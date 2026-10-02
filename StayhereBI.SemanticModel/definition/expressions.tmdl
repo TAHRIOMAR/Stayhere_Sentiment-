@@ -1,0 +1,4 @@
+/// Dossier contenant les CSV produits par src/07_export_powerbi.py (avec la barre oblique finale).
+expression DossierPowerBI = "C:\Users\dell\Downloads\stayhere-sentiment\stayhere-sentiment\data\powerbi\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1c710cda-a126-4433-9373-842646280809
+

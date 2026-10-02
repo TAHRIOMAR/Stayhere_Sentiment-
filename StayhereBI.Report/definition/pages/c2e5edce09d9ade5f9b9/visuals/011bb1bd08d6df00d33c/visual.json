@@ -1,0 +1,183 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "011bb1bd08d6df00d33c",
+  "position": {
+    "x": 64,
+    "y": 72,
+    "z": 5000,
+    "height": 520,
+    "width": 1856,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_theme"
+                    }
+                  },
+                  "Property": "theme"
+                }
+              },
+              "queryRef": "dim_theme.theme",
+              "nativeQueryRef": "theme"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_residence"
+                    }
+                  },
+                  "Property": "residence_court"
+                }
+              },
+              "queryRef": "dim_residence.residence_court",
+              "nativeQueryRef": "residence_court"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_verbatims"
+                    }
+                  },
+                  "Property": "note"
+                }
+              },
+              "queryRef": "fait_verbatims.note",
+              "nativeQueryRef": "note"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_verbatims"
+                    }
+                  },
+                  "Property": "date_avis"
+                }
+              },
+              "queryRef": "fait_verbatims.date_avis",
+              "nativeQueryRef": "date_avis"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_verbatims"
+                    }
+                  },
+                  "Property": "langue"
+                }
+              },
+              "queryRef": "fait_verbatims.langue",
+              "nativeQueryRef": "langue"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_verbatims"
+                    }
+                  },
+                  "Property": "verbatim"
+                }
+              },
+              "queryRef": "fait_verbatims.verbatim",
+              "nativeQueryRef": "verbatim"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fait_verbatims"
+                  }
+                },
+                "Property": "note"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "1050D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "fait_verbatims.verbatim"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Exemples d''irritants (notes les plus basses d''abord)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,2971 @@
+﻿id_avis;theme;polarite;est_force;est_irritant
+1;Propreté;force;1;0
+3;Emplacement;force;1;0
+3;Literie & confort;irritant;0;1
+4;Emplacement;force;1;0
+4;Propreté;force;1;0
+7;Personnel & accueil;irritant;0;1
+8;Emplacement;force;1;0
+8;Propreté;force;1;0
+9;Propreté;irritant;0;1
+12;Emplacement;force;1;0
+15;Emplacement;force;1;0
+17;Emplacement;force;1;0
+20;Bruit & calme;irritant;0;1
+20;Emplacement;force;1;0
+20;Espace & taille;force;1;0
+20;Literie & confort;irritant;0;1
+20;Personnel & accueil;force;1;0
+20;Propreté;irritant;0;1
+20;Rapport qualité/prix;irritant;0;1
+20;Salle de bain & eau;irritant;0;1
+20;Wi-Fi & internet;force;1;0
+20;Équipements & cuisine;irritant;0;1
+20;État & décoration;irritant;0;1
+22;Emplacement;force;1;0
+22;Personnel & accueil;force;1;0
+22;Propreté;mixte;1;1
+23;Bruit & calme;irritant;0;1
+23;Emplacement;irritant;0;1
+23;Literie & confort;force;1;0
+23;Propreté;force;1;0
+28;Emplacement;force;1;0
+28;Espace & taille;force;1;0
+28;Literie & confort;force;1;0
+29;État & décoration;force;1;0
+31;Literie & confort;force;1;0
+31;Propreté;force;1;0
+33;Climatisation & chauffage;irritant;0;1
+33;Emplacement;force;1;0
+33;Salle de bain & eau;irritant;0;1
+33;État & décoration;irritant;0;1
+37;Emplacement;force;1;0
+37;Salle de bain & eau;irritant;0;1
+39;Check-in & communication;force;1;0
+39;Emplacement;force;1;0
+39;Personnel & accueil;force;1;0
+39;Équipements & cuisine;force;1;0
+40;Check-in & communication;force;1;0
+40;Emplacement;force;1;0
+40;Espace & taille;force;1;0
+40;Literie & confort;force;1;0
+40;Personnel & accueil;force;1;0
+40;Équipements & cuisine;force;1;0
+43;Propreté;force;1;0
+44;Emplacement;force;1;0
+44;Espace & taille;force;1;0
+44;Propreté;force;1;0
+44;Équipements & cuisine;force;1;0
+44;État & décoration;force;1;0
+49;Emplacement;force;1;0
+50;Espace & taille;force;1;0
+52;Emplacement;force;1;0
+52;Propreté;force;1;0
+53;Bruit & calme;irritant;0;1
+53;Emplacement;mixte;1;1
+53;Personnel & accueil;force;1;0
+54;Bruit & calme;irritant;0;1
+54;Check-in & communication;force;1;0
+54;Emplacement;irritant;0;1
+54;Parking;force;1;0
+54;Salle de bain & eau;force;1;0
+54;Équipements & cuisine;force;1;0
+55;Emplacement;mixte;1;1
+55;Personnel & accueil;irritant;0;1
+55;Propreté;irritant;0;1
+55;Salle de bain & eau;irritant;0;1
+56;Emplacement;force;1;0
+56;Propreté;force;1;0
+58;Climatisation & chauffage;irritant;0;1
+58;Emplacement;force;1;0
+58;Équipements & cuisine;irritant;0;1
+59;Bruit & calme;force;1;0
+59;Check-in & communication;force;1;0
+59;Emplacement;force;1;0
+59;Espace & taille;force;1;0
+59;Personnel & accueil;force;1;0
+59;Propreté;force;1;0
+59;Salle de bain & eau;mixte;1;1
+59;Équipements & cuisine;force;1;0
+63;Personnel & accueil;force;1;0
+64;Espace & taille;force;1;0
+64;Propreté;force;1;0
+65;Emplacement;force;1;0
+65;Propreté;force;1;0
+65;Salle de bain & eau;irritant;0;1
+65;État & décoration;force;1;0
+70;Bruit & calme;irritant;0;1
+70;Emplacement;force;1;0
+71;Personnel & accueil;irritant;0;1
+73;Propreté;force;1;0
+74;Emplacement;force;1;0
+74;Personnel & accueil;force;1;0
+74;Propreté;irritant;0;1
+76;Personnel & accueil;force;1;0
+76;Propreté;force;1;0
+81;Emplacement;force;1;0
+81;Espace & taille;force;1;0
+81;Personnel & accueil;force;1;0
+82;Check-in & communication;irritant;0;1
+82;Emplacement;force;1;0
+82;Personnel & accueil;force;1;0
+82;Propreté;force;1;0
+82;Équipements & cuisine;mixte;1;1
+83;Emplacement;force;1;0
+83;Espace & taille;force;1;0
+83;Propreté;force;1;0
+83;Salle de bain & eau;irritant;0;1
+84;Check-in & communication;irritant;0;1
+84;Espace & taille;irritant;0;1
+84;Propreté;mixte;1;1
+84;Salle de bain & eau;mixte;1;1
+86;Emplacement;force;1;0
+86;Propreté;mixte;1;1
+87;Bruit & calme;irritant;0;1
+87;Salle de bain & eau;irritant;0;1
+87;Équipements & cuisine;irritant;0;1
+88;Emplacement;force;1;0
+88;Équipements & cuisine;irritant;0;1
+89;Emplacement;irritant;0;1
+89;Parking;irritant;0;1
+89;Personnel & accueil;force;1;0
+89;Propreté;irritant;0;1
+89;Rapport qualité/prix;irritant;0;1
+92;Climatisation & chauffage;force;1;0
+92;Personnel & accueil;force;1;0
+92;Salle de bain & eau;irritant;0;1
+92;Équipements & cuisine;force;1;0
+92;État & décoration;force;1;0
+93;Literie & confort;irritant;0;1
+93;Équipements & cuisine;irritant;0;1
+94;Climatisation & chauffage;irritant;0;1
+94;Emplacement;force;1;0
+95;Climatisation & chauffage;irritant;0;1
+99;Climatisation & chauffage;irritant;0;1
+99;Emplacement;force;1;0
+99;Personnel & accueil;irritant;0;1
+99;Équipements & cuisine;irritant;0;1
+99;État & décoration;irritant;0;1
+101;Emplacement;force;1;0
+101;Espace & taille;irritant;0;1
+101;Propreté;force;1;0
+101;Rapport qualité/prix;irritant;0;1
+101;Équipements & cuisine;force;1;0
+101;État & décoration;force;1;0
+106;Check-in & communication;force;1;0
+106;Personnel & accueil;force;1;0
+112;Emplacement;force;1;0
+112;Propreté;force;1;0
+115;Espace & taille;irritant;0;1
+115;Literie & confort;irritant;0;1
+115;Parking;irritant;0;1
+115;Personnel & accueil;irritant;0;1
+118;Bruit & calme;irritant;0;1
+118;Literie & confort;force;1;0
+118;Salle de bain & eau;force;1;0
+120;Emplacement;force;1;0
+120;Salle de bain & eau;irritant;0;1
+123;Emplacement;force;1;0
+123;Propreté;force;1;0
+123;Équipements & cuisine;force;1;0
+124;Emplacement;irritant;0;1
+124;Literie & confort;force;1;0
+124;Personnel & accueil;force;1;0
+124;Salle de bain & eau;force;1;0
+124;Wi-Fi & internet;irritant;0;1
+124;Équipements & cuisine;force;1;0
+126;Emplacement;force;1;0
+126;Propreté;irritant;0;1
+128;Literie & confort;force;1;0
+128;Personnel & accueil;force;1;0
+128;Propreté;force;1;0
+129;Personnel & accueil;irritant;0;1
+129;Propreté;irritant;0;1
+129;Wi-Fi & internet;irritant;0;1
+129;Équipements & cuisine;irritant;0;1
+130;Espace & taille;irritant;0;1
+130;Propreté;mixte;1;1
+130;Salle de bain & eau;force;1;0
+130;Équipements & cuisine;force;1;0
+132;Emplacement;force;1;0
+132;Literie & confort;irritant;0;1
+134;Wi-Fi & internet;irritant;0;1
+135;Literie & confort;force;1;0
+136;Espace & taille;force;1;0
+136;Équipements & cuisine;force;1;0
+138;Bruit & calme;force;1;0
+138;Personnel & accueil;force;1;0
+138;Propreté;force;1;0
+139;Emplacement;force;1;0
+139;Personnel & accueil;force;1;0
+139;Propreté;irritant;0;1
+139;État & décoration;irritant;0;1
+140;Bruit & calme;force;1;0
+140;Emplacement;force;1;0
+140;Personnel & accueil;force;1;0
+140;Propreté;force;1;0
+140;Équipements & cuisine;force;1;0
+141;Bruit & calme;force;1;0
+141;Personnel & accueil;force;1;0
+142;Parking;mixte;1;1
+142;Personnel & accueil;force;1;0
+145;Personnel & accueil;force;1;0
+145;État & décoration;force;1;0
+146;Propreté;force;1;0
+148;Check-in & communication;force;1;0
+148;Literie & confort;force;1;0
+148;Personnel & accueil;force;1;0
+148;Propreté;irritant;0;1
+148;État & décoration;force;1;0
+152;Personnel & accueil;force;1;0
+154;Emplacement;force;1;0
+154;Espace & taille;irritant;0;1
+154;Propreté;force;1;0
+154;Rapport qualité/prix;force;1;0
+155;Bruit & calme;force;1;0
+155;Check-in & communication;force;1;0
+155;Personnel & accueil;force;1;0
+155;Équipements & cuisine;force;1;0
+158;Parking;force;1;0
+158;État & décoration;force;1;0
+160;Emplacement;force;1;0
+160;Personnel & accueil;force;1;0
+161;Accès & signalétique;irritant;0;1
+161;Emplacement;irritant;0;1
+161;Literie & confort;irritant;0;1
+161;Personnel & accueil;force;1;0
+161;Rapport qualité/prix;force;1;0
+161;Salle de bain & eau;force;1;0
+164;Bruit & calme;irritant;0;1
+164;Personnel & accueil;force;1;0
+164;Propreté;force;1;0
+166;Literie & confort;force;1;0
+166;Personnel & accueil;force;1;0
+168;Bruit & calme;irritant;0;1
+168;Espace & taille;irritant;0;1
+168;Personnel & accueil;force;1;0
+168;Rapport qualité/prix;irritant;0;1
+177;Emplacement;force;1;0
+177;Personnel & accueil;force;1;0
+194;Emplacement;force;1;0
+194;Literie & confort;force;1;0
+196;Personnel & accueil;force;1;0
+202;Emplacement;force;1;0
+202;Personnel & accueil;mixte;1;1
+202;Propreté;force;1;0
+202;Équipements & cuisine;irritant;0;1
+206;Emplacement;force;1;0
+206;Parking;force;1;0
+206;État & décoration;force;1;0
+210;Propreté;irritant;0;1
+210;Rapport qualité/prix;irritant;0;1
+210;Équipements & cuisine;irritant;0;1
+210;État & décoration;irritant;0;1
+211;Espace & taille;force;1;0
+211;Rapport qualité/prix;force;1;0
+215;Bruit & calme;irritant;0;1
+215;Emplacement;force;1;0
+215;Espace & taille;force;1;0
+216;Literie & confort;force;1;0
+216;Personnel & accueil;force;1;0
+217;Emplacement;force;1;0
+217;Propreté;irritant;0;1
+219;Check-in & communication;irritant;0;1
+219;Literie & confort;force;1;0
+219;Personnel & accueil;irritant;0;1
+224;Check-in & communication;irritant;0;1
+224;Emplacement;force;1;0
+224;Personnel & accueil;irritant;0;1
+224;Rapport qualité/prix;irritant;0;1
+234;Personnel & accueil;force;1;0
+237;Accès & signalétique;irritant;0;1
+237;Literie & confort;irritant;0;1
+237;Personnel & accueil;force;1;0
+237;Salle de bain & eau;irritant;0;1
+238;Propreté;force;1;0
+239;Bruit & calme;force;1;0
+239;Emplacement;force;1;0
+239;Personnel & accueil;force;1;0
+239;Propreté;irritant;0;1
+240;Check-in & communication;irritant;0;1
+240;Personnel & accueil;force;1;0
+241;Équipements & cuisine;force;1;0
+242;Emplacement;force;1;0
+242;Personnel & accueil;force;1;0
+242;Propreté;force;1;0
+244;Check-in & communication;irritant;0;1
+244;Personnel & accueil;force;1;0
+247;État & décoration;force;1;0
+248;Accès & signalétique;irritant;0;1
+248;Emplacement;force;1;0
+248;Parking;force;1;0
+248;Personnel & accueil;force;1;0
+249;Climatisation & chauffage;irritant;0;1
+249;Espace & taille;irritant;0;1
+249;Literie & confort;irritant;0;1
+253;Emplacement;force;1;0
+254;Accès & signalétique;irritant;0;1
+254;Bruit & calme;force;1;0
+254;Emplacement;force;1;0
+254;Literie & confort;force;1;0
+254;Propreté;force;1;0
+254;Équipements & cuisine;force;1;0
+254;État & décoration;force;1;0
+256;Espace & taille;irritant;0;1
+256;Literie & confort;mixte;1;1
+256;Salle de bain & eau;force;1;0
+256;Équipements & cuisine;mixte;1;1
+256;État & décoration;irritant;0;1
+259;Parking;force;1;0
+259;Personnel & accueil;force;1;0
+259;Propreté;force;1;0
+259;État & décoration;force;1;0
+261;Literie & confort;force;1;0
+261;Personnel & accueil;force;1;0
+261;Équipements & cuisine;force;1;0
+262;Personnel & accueil;force;1;0
+263;Personnel & accueil;force;1;0
+266;Emplacement;force;1;0
+267;Bruit & calme;force;1;0
+267;Emplacement;force;1;0
+267;Literie & confort;force;1;0
+267;Personnel & accueil;force;1;0
+268;Literie & confort;force;1;0
+272;Emplacement;force;1;0
+272;Personnel & accueil;force;1;0
+272;Propreté;force;1;0
+272;Rapport qualité/prix;force;1;0
+273;Emplacement;force;1;0
+273;Personnel & accueil;force;1;0
+273;Propreté;force;1;0
+273;État & décoration;force;1;0
+274;Rapport qualité/prix;force;1;0
+275;Personnel & accueil;force;1;0
+278;Emplacement;force;1;0
+278;Literie & confort;force;1;0
+278;Personnel & accueil;force;1;0
+278;Propreté;force;1;0
+278;État & décoration;force;1;0
+279;Personnel & accueil;force;1;0
+279;Propreté;force;1;0
+279;Équipements & cuisine;force;1;0
+280;Emplacement;force;1;0
+280;Personnel & accueil;force;1;0
+280;Propreté;force;1;0
+280;Équipements & cuisine;force;1;0
+281;Personnel & accueil;force;1;0
+281;Wi-Fi & internet;force;1;0
+282;Bruit & calme;force;1;0
+282;Emplacement;force;1;0
+282;Literie & confort;force;1;0
+282;Personnel & accueil;force;1;0
+286;Bruit & calme;force;1;0
+286;Emplacement;force;1;0
+286;Espace & taille;force;1;0
+286;Literie & confort;force;1;0
+286;Personnel & accueil;force;1;0
+286;État & décoration;force;1;0
+288;Personnel & accueil;force;1;0
+289;Check-in & communication;force;1;0
+289;Personnel & accueil;force;1;0
+289;État & décoration;force;1;0
+291;Personnel & accueil;force;1;0
+293;Emplacement;force;1;0
+293;Propreté;force;1;0
+297;Personnel & accueil;force;1;0
+298;Emplacement;force;1;0
+299;Personnel & accueil;force;1;0
+299;Propreté;force;1;0
+299;Équipements & cuisine;force;1;0
+301;Bruit & calme;force;1;0
+301;Personnel & accueil;force;1;0
+302;Emplacement;force;1;0
+302;Personnel & accueil;force;1;0
+302;Rapport qualité/prix;force;1;0
+304;Personnel & accueil;force;1;0
+305;Personnel & accueil;mixte;1;1
+305;Équipements & cuisine;irritant;0;1
+306;Personnel & accueil;force;1;0
+308;Espace & taille;force;1;0
+308;Literie & confort;irritant;0;1
+308;Personnel & accueil;force;1;0
+308;Propreté;force;1;0
+308;Équipements & cuisine;irritant;0;1
+310;Emplacement;force;1;0
+310;Rapport qualité/prix;force;1;0
+311;Espace & taille;irritant;0;1
+311;Personnel & accueil;force;1;0
+312;Personnel & accueil;force;1;0
+315;Bruit & calme;irritant;0;1
+315;Emplacement;force;1;0
+315;État & décoration;force;1;0
+316;Emplacement;force;1;0
+316;Personnel & accueil;mixte;1;1
+320;Emplacement;force;1;0
+320;Espace & taille;force;1;0
+320;Literie & confort;force;1;0
+326;Emplacement;force;1;0
+326;Personnel & accueil;force;1;0
+333;Propreté;force;1;0
+333;Salle de bain & eau;force;1;0
+335;Emplacement;force;1;0
+335;Literie & confort;force;1;0
+335;Personnel & accueil;force;1;0
+335;Propreté;force;1;0
+336;Literie & confort;force;1;0
+336;Personnel & accueil;force;1;0
+336;Propreté;force;1;0
+337;Personnel & accueil;force;1;0
+337;Propreté;force;1;0
+338;Bruit & calme;force;1;0
+338;Literie & confort;force;1;0
+338;Personnel & accueil;force;1;0
+338;Propreté;force;1;0
+343;Emplacement;force;1;0
+346;Emplacement;force;1;0
+346;Propreté;force;1;0
+352;Emplacement;force;1;0
+352;Literie & confort;force;1;0
+352;Personnel & accueil;force;1;0
+353;Literie & confort;force;1;0
+353;Personnel & accueil;force;1;0
+353;Wi-Fi & internet;irritant;0;1
+355;Emplacement;force;1;0
+355;Personnel & accueil;force;1;0
+355;Propreté;force;1;0
+356;Check-in & communication;force;1;0
+356;Emplacement;force;1;0
+356;Literie & confort;force;1;0
+356;Équipements & cuisine;irritant;0;1
+356;État & décoration;force;1;0
+359;Accès & signalétique;irritant;0;1
+359;Personnel & accueil;force;1;0
+363;Emplacement;force;1;0
+363;Personnel & accueil;force;1;0
+366;Bruit & calme;force;1;0
+366;Emplacement;force;1;0
+366;Literie & confort;force;1;0
+366;Personnel & accueil;force;1;0
+366;Propreté;force;1;0
+367;Emplacement;force;1;0
+367;Personnel & accueil;force;1;0
+367;Propreté;force;1;0
+368;Climatisation & chauffage;force;1;0
+368;Propreté;force;1;0
+368;Équipements & cuisine;force;1;0
+369;Literie & confort;force;1;0
+370;Literie & confort;force;1;0
+370;Personnel & accueil;force;1;0
+370;Propreté;force;1;0
+370;Rapport qualité/prix;force;1;0
+372;Literie & confort;force;1;0
+372;Propreté;force;1;0
+372;État & décoration;force;1;0
+377;Emplacement;force;1;0
+377;Personnel & accueil;force;1;0
+377;État & décoration;force;1;0
+379;Emplacement;force;1;0
+379;Literie & confort;force;1;0
+379;Personnel & accueil;force;1;0
+379;Propreté;force;1;0
+380;Emplacement;force;1;0
+380;Personnel & accueil;force;1;0
+381;Personnel & accueil;force;1;0
+383;Accès & signalétique;irritant;0;1
+383;Bruit & calme;force;1;0
+383;Personnel & accueil;force;1;0
+383;Propreté;force;1;0
+384;Check-in & communication;force;1;0
+384;Espace & taille;irritant;0;1
+384;Parking;force;1;0
+384;Personnel & accueil;force;1;0
+384;Propreté;irritant;0;1
+384;Rapport qualité/prix;force;1;0
+386;Accès & signalétique;irritant;0;1
+386;Personnel & accueil;irritant;0;1
+387;Literie & confort;force;1;0
+387;Personnel & accueil;force;1;0
+387;Propreté;force;1;0
+387;Équipements & cuisine;force;1;0
+390;Parking;force;1;0
+390;Personnel & accueil;force;1;0
+390;Rapport qualité/prix;force;1;0
+393;Personnel & accueil;force;1;0
+393;Équipements & cuisine;force;1;0
+397;Personnel & accueil;force;1;0
+399;Accès & signalétique;irritant;0;1
+399;Emplacement;force;1;0
+399;Personnel & accueil;force;1;0
+399;Propreté;force;1;0
+401;Emplacement;force;1;0
+401;Espace & taille;force;1;0
+401;Personnel & accueil;force;1;0
+401;Équipements & cuisine;force;1;0
+403;Bruit & calme;force;1;0
+404;Literie & confort;force;1;0
+404;Parking;force;1;0
+404;Personnel & accueil;force;1;0
+404;Propreté;force;1;0
+406;Personnel & accueil;force;1;0
+407;Personnel & accueil;force;1;0
+410;Personnel & accueil;force;1;0
+410;Équipements & cuisine;force;1;0
+411;Emplacement;force;1;0
+411;Personnel & accueil;force;1;0
+411;Propreté;force;1;0
+412;Emplacement;force;1;0
+412;Personnel & accueil;force;1;0
+415;Wi-Fi & internet;irritant;0;1
+417;Emplacement;force;1;0
+417;Literie & confort;force;1;0
+417;Personnel & accueil;force;1;0
+417;Wi-Fi & internet;irritant;0;1
+419;Personnel & accueil;force;1;0
+419;Équipements & cuisine;force;1;0
+420;Check-in & communication;force;1;0
+420;Personnel & accueil;force;1;0
+422;Emplacement;force;1;0
+422;Propreté;force;1;0
+423;Emplacement;force;1;0
+423;Literie & confort;force;1;0
+423;Personnel & accueil;force;1;0
+423;Propreté;force;1;0
+424;Espace & taille;force;1;0
+424;Literie & confort;irritant;0;1
+424;Personnel & accueil;force;1;0
+424;Équipements & cuisine;mixte;1;1
+425;Parking;force;1;0
+425;Personnel & accueil;force;1;0
+425;Équipements & cuisine;force;1;0
+427;Emplacement;force;1;0
+427;Personnel & accueil;force;1;0
+427;Propreté;force;1;0
+428;Propreté;irritant;0;1
+428;Salle de bain & eau;irritant;0;1
+432;Climatisation & chauffage;irritant;0;1
+432;Propreté;irritant;0;1
+434;Climatisation & chauffage;irritant;0;1
+434;Espace & taille;irritant;0;1
+434;Personnel & accueil;irritant;0;1
+434;Propreté;irritant;0;1
+435;Bruit & calme;force;1;0
+435;Emplacement;force;1;0
+435;Propreté;force;1;0
+435;Rapport qualité/prix;force;1;0
+437;Personnel & accueil;force;1;0
+438;Climatisation & chauffage;force;1;0
+438;Emplacement;force;1;0
+438;Parking;force;1;0
+438;Personnel & accueil;force;1;0
+438;Propreté;irritant;0;1
+438;État & décoration;irritant;0;1
+447;Check-in & communication;irritant;0;1
+447;Emplacement;force;1;0
+447;Équipements & cuisine;irritant;0;1
+448;Literie & confort;irritant;0;1
+448;Personnel & accueil;force;1;0
+448;Équipements & cuisine;irritant;0;1
+450;Emplacement;force;1;0
+450;Literie & confort;force;1;0
+450;Personnel & accueil;force;1;0
+450;Propreté;force;1;0
+450;Rapport qualité/prix;force;1;0
+451;Rapport qualité/prix;force;1;0
+452;Emplacement;force;1;0
+452;Parking;irritant;0;1
+453;Check-in & communication;irritant;0;1
+453;Emplacement;force;1;0
+453;Équipements & cuisine;irritant;0;1
+458;Emplacement;force;1;0
+458;Literie & confort;force;1;0
+460;Climatisation & chauffage;irritant;0;1
+460;Literie & confort;force;1;0
+460;Personnel & accueil;force;1;0
+460;Salle de bain & eau;force;1;0
+460;Équipements & cuisine;force;1;0
+465;Personnel & accueil;force;1;0
+465;État & décoration;force;1;0
+467;Emplacement;force;1;0
+467;Literie & confort;irritant;0;1
+467;Parking;force;1;0
+467;Salle de bain & eau;irritant;0;1
+469;Check-in & communication;irritant;0;1
+469;Emplacement;force;1;0
+469;Personnel & accueil;force;1;0
+469;Salle de bain & eau;irritant;0;1
+469;État & décoration;irritant;0;1
+470;Emplacement;force;1;0
+470;Propreté;irritant;0;1
+470;Équipements & cuisine;irritant;0;1
+471;Propreté;force;1;0
+472;Personnel & accueil;force;1;0
+473;Bruit & calme;irritant;0;1
+473;Climatisation & chauffage;irritant;0;1
+473;Emplacement;force;1;0
+473;Équipements & cuisine;irritant;0;1
+476;Équipements & cuisine;irritant;0;1
+478;Équipements & cuisine;force;1;0
+483;Emplacement;force;1;0
+483;Literie & confort;irritant;0;1
+483;Personnel & accueil;force;1;0
+483;Propreté;irritant;0;1
+483;Équipements & cuisine;force;1;0
+483;État & décoration;irritant;0;1
+487;Emplacement;force;1;0
+487;Personnel & accueil;mixte;1;1
+487;Propreté;mixte;1;1
+487;Rapport qualité/prix;irritant;0;1
+487;Salle de bain & eau;irritant;0;1
+488;Emplacement;force;1;0
+488;Parking;force;1;0
+488;Personnel & accueil;force;1;0
+488;Propreté;force;1;0
+489;Emplacement;force;1;0
+489;Salle de bain & eau;irritant;0;1
+491;Emplacement;force;1;0
+492;Propreté;force;1;0
+494;Parking;force;1;0
+494;Salle de bain & eau;irritant;0;1
+497;Personnel & accueil;force;1;0
+497;Propreté;force;1;0
+501;Emplacement;irritant;0;1
+501;Personnel & accueil;force;1;0
+501;Salle de bain & eau;irritant;0;1
+502;Emplacement;force;1;0
+502;Personnel & accueil;force;1;0
+502;Propreté;force;1;0
+502;Rapport qualité/prix;force;1;0
+502;Équipements & cuisine;force;1;0
+503;Emplacement;force;1;0
+503;Personnel & accueil;force;1;0
+505;Personnel & accueil;force;1;0
+505;Propreté;force;1;0
+505;Rapport qualité/prix;force;1;0
+505;État & décoration;force;1;0
+509;Emplacement;force;1;0
+509;Espace & taille;force;1;0
+509;Personnel & accueil;force;1;0
+509;Propreté;force;1;0
+514;Personnel & accueil;force;1;0
+514;Wi-Fi & internet;irritant;0;1
+515;Check-in & communication;force;1;0
+515;Personnel & accueil;force;1;0
+515;Propreté;force;1;0
+516;Personnel & accueil;force;1;0
+518;Espace & taille;force;1;0
+518;Literie & confort;irritant;0;1
+518;Personnel & accueil;force;1;0
+518;Propreté;force;1;0
+518;Wi-Fi & internet;irritant;0;1
+519;Emplacement;force;1;0
+519;État & décoration;force;1;0
+521;Espace & taille;force;1;0
+521;Literie & confort;force;1;0
+521;Rapport qualité/prix;force;1;0
+522;Emplacement;force;1;0
+524;Bruit & calme;force;1;0
+524;Emplacement;force;1;0
+524;Wi-Fi & internet;irritant;0;1
+526;Emplacement;force;1;0
+526;Espace & taille;force;1;0
+526;Literie & confort;force;1;0
+526;Personnel & accueil;force;1;0
+526;Propreté;force;1;0
+529;Accès & signalétique;irritant;0;1
+529;Emplacement;force;1;0
+529;Literie & confort;force;1;0
+529;Personnel & accueil;irritant;0;1
+530;Emplacement;force;1;0
+530;Literie & confort;force;1;0
+530;Personnel & accueil;force;1;0
+530;Propreté;force;1;0
+533;Emplacement;force;1;0
+533;Espace & taille;irritant;0;1
+533;Salle de bain & eau;irritant;0;1
+534;Emplacement;force;1;0
+534;Literie & confort;force;1;0
+534;Personnel & accueil;force;1;0
+534;Propreté;force;1;0
+534;État & décoration;force;1;0
+537;Emplacement;irritant;0;1
+537;Parking;force;1;0
+537;Personnel & accueil;irritant;0;1
+537;Propreté;force;1;0
+538;Literie & confort;force;1;0
+538;Propreté;force;1;0
+540;Emplacement;force;1;0
+540;Literie & confort;force;1;0
+540;Propreté;mixte;1;1
+540;Salle de bain & eau;irritant;0;1
+540;Équipements & cuisine;irritant;0;1
+545;Emplacement;force;1;0
+547;Climatisation & chauffage;irritant;0;1
+547;Personnel & accueil;force;1;0
+547;Propreté;force;1;0
+548;Emplacement;force;1;0
+548;Literie & confort;irritant;0;1
+548;Parking;force;1;0
+548;Personnel & accueil;force;1;0
+548;Propreté;irritant;0;1
+551;Accès & signalétique;irritant;0;1
+551;Bruit & calme;irritant;0;1
+551;Espace & taille;irritant;0;1
+551;Personnel & accueil;force;1;0
+551;Propreté;force;1;0
+551;Salle de bain & eau;irritant;0;1
+554;Espace & taille;force;1;0
+554;Propreté;force;1;0
+556;Accès & signalétique;irritant;0;1
+556;Emplacement;force;1;0
+556;Literie & confort;irritant;0;1
+556;Parking;force;1;0
+556;Personnel & accueil;mixte;1;1
+556;Propreté;force;1;0
+557;Climatisation & chauffage;irritant;0;1
+557;Emplacement;force;1;0
+557;Literie & confort;force;1;0
+557;Propreté;force;1;0
+557;État & décoration;irritant;0;1
+559;Emplacement;force;1;0
+563;Accès & signalétique;irritant;0;1
+563;Personnel & accueil;force;1;0
+564;Emplacement;force;1;0
+564;Literie & confort;force;1;0
+564;Propreté;force;1;0
+567;Emplacement;irritant;0;1
+567;Propreté;irritant;0;1
+567;Salle de bain & eau;irritant;0;1
+568;Emplacement;force;1;0
+569;Espace & taille;force;1;0
+569;Rapport qualité/prix;force;1;0
+572;Emplacement;force;1;0
+572;Personnel & accueil;force;1;0
+575;Personnel & accueil;force;1;0
+576;Emplacement;force;1;0
+576;Propreté;irritant;0;1
+577;Literie & confort;force;1;0
+578;Bruit & calme;irritant;0;1
+578;Check-in & communication;irritant;0;1
+578;Emplacement;force;1;0
+578;Espace & taille;force;1;0
+578;Personnel & accueil;force;1;0
+578;Salle de bain & eau;force;1;0
+580;Emplacement;force;1;0
+580;Espace & taille;irritant;0;1
+580;Personnel & accueil;force;1;0
+580;Propreté;force;1;0
+580;Équipements & cuisine;force;1;0
+585;Personnel & accueil;force;1;0
+586;Bruit & calme;irritant;0;1
+586;Check-in & communication;force;1;0
+586;Emplacement;force;1;0
+586;Literie & confort;force;1;0
+589;Emplacement;force;1;0
+589;Parking;force;1;0
+590;Emplacement;force;1;0
+590;Équipements & cuisine;force;1;0
+592;Espace & taille;force;1;0
+592;Équipements & cuisine;force;1;0
+599;Emplacement;force;1;0
+599;Literie & confort;force;1;0
+599;Personnel & accueil;force;1;0
+599;Propreté;irritant;0;1
+600;Personnel & accueil;force;1;0
+602;Bruit & calme;irritant;0;1
+602;Emplacement;force;1;0
+602;Literie & confort;irritant;0;1
+602;Propreté;force;1;0
+602;Salle de bain & eau;irritant;0;1
+603;Bruit & calme;irritant;0;1
+603;Emplacement;force;1;0
+603;Personnel & accueil;irritant;0;1
+603;Propreté;irritant;0;1
+603;Salle de bain & eau;irritant;0;1
+603;Équipements & cuisine;irritant;0;1
+609;Espace & taille;force;1;0
+609;Équipements & cuisine;force;1;0
+609;État & décoration;irritant;0;1
+611;Emplacement;force;1;0
+611;Personnel & accueil;force;1;0
+611;Propreté;force;1;0
+612;Emplacement;force;1;0
+612;Literie & confort;force;1;0
+612;État & décoration;force;1;0
+615;Emplacement;force;1;0
+617;Espace & taille;irritant;0;1
+617;Literie & confort;force;1;0
+617;Personnel & accueil;force;1;0
+617;Salle de bain & eau;irritant;0;1
+618;Check-in & communication;force;1;0
+618;Personnel & accueil;force;1;0
+618;Propreté;force;1;0
+619;Emplacement;force;1;0
+619;Espace & taille;irritant;0;1
+619;Rapport qualité/prix;irritant;0;1
+619;Salle de bain & eau;irritant;0;1
+625;Personnel & accueil;force;1;0
+626;Literie & confort;mixte;1;1
+626;Propreté;force;1;0
+629;Espace & taille;irritant;0;1
+629;Personnel & accueil;force;1;0
+629;Propreté;irritant;0;1
+631;Climatisation & chauffage;irritant;0;1
+631;Espace & taille;force;1;0
+631;Personnel & accueil;force;1;0
+637;Personnel & accueil;force;1;0
+638;Accès & signalétique;mixte;1;1
+638;Check-in & communication;force;1;0
+638;Espace & taille;force;1;0
+638;Literie & confort;force;1;0
+638;Parking;irritant;0;1
+638;Personnel & accueil;mixte;1;1
+638;Équipements & cuisine;irritant;0;1
+639;Parking;force;1;0
+640;Literie & confort;force;1;0
+640;Salle de bain & eau;irritant;0;1
+640;Équipements & cuisine;mixte;1;1
+640;État & décoration;irritant;0;1
+642;Personnel & accueil;force;1;0
+642;Propreté;force;1;0
+643;Emplacement;force;1;0
+643;Personnel & accueil;force;1;0
+643;Propreté;force;1;0
+646;Emplacement;force;1;0
+646;Personnel & accueil;force;1;0
+646;Propreté;force;1;0
+647;Climatisation & chauffage;irritant;0;1
+647;Emplacement;force;1;0
+647;Équipements & cuisine;irritant;0;1
+648;Check-in & communication;force;1;0
+648;Emplacement;mixte;1;1
+648;Espace & taille;force;1;0
+648;Personnel & accueil;force;1;0
+648;Salle de bain & eau;irritant;0;1
+648;Wi-Fi & internet;force;1;0
+648;Équipements & cuisine;force;1;0
+650;Accès & signalétique;irritant;0;1
+650;Bruit & calme;irritant;0;1
+650;Emplacement;mixte;1;1
+650;Espace & taille;irritant;0;1
+650;Literie & confort;irritant;0;1
+650;Personnel & accueil;mixte;1;1
+650;Propreté;irritant;0;1
+650;Équipements & cuisine;irritant;0;1
+651;Literie & confort;force;1;0
+651;Parking;force;1;0
+651;Propreté;force;1;0
+651;État & décoration;force;1;0
+652;Check-in & communication;irritant;0;1
+653;Accès & signalétique;irritant;0;1
+653;Bruit & calme;irritant;0;1
+655;Bruit & calme;irritant;0;1
+655;Check-in & communication;irritant;0;1
+655;Emplacement;mixte;1;1
+655;Espace & taille;irritant;0;1
+655;Personnel & accueil;irritant;0;1
+655;Propreté;mixte;1;1
+655;Rapport qualité/prix;force;1;0
+658;Personnel & accueil;force;1;0
+659;Emplacement;force;1;0
+660;Check-in & communication;irritant;0;1
+660;Climatisation & chauffage;force;1;0
+660;Emplacement;force;1;0
+660;Espace & taille;irritant;0;1
+660;Propreté;irritant;0;1
+660;Salle de bain & eau;mixte;1;1
+660;État & décoration;irritant;0;1
+662;Personnel & accueil;irritant;0;1
+664;Emplacement;mixte;1;1
+667;État & décoration;force;1;0
+670;Emplacement;force;1;0
+670;Literie & confort;force;1;0
+671;Espace & taille;irritant;0;1
+671;Literie & confort;irritant;0;1
+671;État & décoration;irritant;0;1
+672;Propreté;force;1;0
+675;Personnel & accueil;force;1;0
+675;Rapport qualité/prix;irritant;0;1
+675;État & décoration;irritant;0;1
+676;Literie & confort;force;1;0
+676;Propreté;force;1;0
+679;Check-in & communication;irritant;0;1
+679;Personnel & accueil;irritant;0;1
+679;Propreté;force;1;0
+679;Salle de bain & eau;force;1;0
+681;Accès & signalétique;force;1;0
+681;Personnel & accueil;force;1;0
+683;Propreté;irritant;0;1
+689;Personnel & accueil;force;1;0
+689;Propreté;force;1;0
+693;Check-in & communication;irritant;0;1
+693;Emplacement;force;1;0
+693;Personnel & accueil;mixte;1;1
+693;Rapport qualité/prix;irritant;0;1
+694;Bruit & calme;irritant;0;1
+694;Climatisation & chauffage;irritant;0;1
+694;Emplacement;force;1;0
+694;Parking;force;1;0
+694;Salle de bain & eau;irritant;0;1
+697;Climatisation & chauffage;force;1;0
+697;Espace & taille;force;1;0
+697;Propreté;force;1;0
+698;Climatisation & chauffage;irritant;0;1
+698;Emplacement;force;1;0
+698;Literie & confort;force;1;0
+699;Emplacement;force;1;0
+699;Personnel & accueil;force;1;0
+700;Literie & confort;force;1;0
+700;Parking;force;1;0
+700;Personnel & accueil;force;1;0
+700;Propreté;force;1;0
+704;Emplacement;force;1;0
+704;Literie & confort;force;1;0
+704;Personnel & accueil;force;1;0
+706;Check-in & communication;irritant;0;1
+706;Emplacement;irritant;0;1
+706;Personnel & accueil;irritant;0;1
+708;Literie & confort;force;1;0
+708;Salle de bain & eau;irritant;0;1
+712;Literie & confort;force;1;0
+717;Accès & signalétique;irritant;0;1
+717;Emplacement;force;1;0
+717;Espace & taille;irritant;0;1
+717;Personnel & accueil;force;1;0
+717;Propreté;irritant;0;1
+717;Salle de bain & eau;irritant;0;1
+718;Emplacement;irritant;0;1
+719;Emplacement;force;1;0
+721;Bruit & calme;force;1;0
+721;Emplacement;force;1;0
+721;Personnel & accueil;force;1;0
+721;Propreté;force;1;0
+721;Équipements & cuisine;force;1;0
+725;Emplacement;force;1;0
+725;Personnel & accueil;force;1;0
+725;Rapport qualité/prix;force;1;0
+729;Personnel & accueil;force;1;0
+729;Propreté;mixte;1;1
+732;Accès & signalétique;force;1;0
+732;Check-in & communication;mixte;1;1
+732;Emplacement;force;1;0
+732;Personnel & accueil;mixte;1;1
+732;Propreté;force;1;0
+732;Salle de bain & eau;irritant;0;1
+732;Équipements & cuisine;irritant;0;1
+733;Check-in & communication;irritant;0;1
+733;Emplacement;force;1;0
+733;Literie & confort;irritant;0;1
+733;Propreté;irritant;0;1
+733;État & décoration;irritant;0;1
+734;Espace & taille;irritant;0;1
+734;Parking;irritant;0;1
+737;Parking;irritant;0;1
+745;Literie & confort;irritant;0;1
+745;Propreté;irritant;0;1
+745;Salle de bain & eau;irritant;0;1
+745;Équipements & cuisine;irritant;0;1
+746;Bruit & calme;force;1;0
+748;Literie & confort;force;1;0
+748;Parking;force;1;0
+748;État & décoration;force;1;0
+749;Personnel & accueil;force;1;0
+749;État & décoration;irritant;0;1
+750;Literie & confort;irritant;0;1
+750;Propreté;irritant;0;1
+751;Literie & confort;force;1;0
+751;Équipements & cuisine;mixte;1;1
+753;Salle de bain & eau;irritant;0;1
+753;État & décoration;irritant;0;1
+755;Bruit & calme;irritant;0;1
+755;Personnel & accueil;force;1;0
+755;Salle de bain & eau;force;1;0
+755;Équipements & cuisine;force;1;0
+756;Climatisation & chauffage;force;1;0
+756;Personnel & accueil;force;1;0
+757;Literie & confort;force;1;0
+758;Emplacement;force;1;0
+758;Personnel & accueil;force;1;0
+761;Emplacement;force;1;0
+761;Personnel & accueil;force;1;0
+761;Propreté;force;1;0
+761;État & décoration;force;1;0
+762;Propreté;irritant;0;1
+765;Personnel & accueil;force;1;0
+765;Propreté;force;1;0
+770;Emplacement;force;1;0
+774;Personnel & accueil;force;1;0
+774;Propreté;force;1;0
+775;Emplacement;force;1;0
+775;Salle de bain & eau;irritant;0;1
+775;État & décoration;force;1;0
+776;Emplacement;force;1;0
+779;Emplacement;force;1;0
+779;Espace & taille;force;1;0
+779;Parking;force;1;0
+779;Personnel & accueil;force;1;0
+779;Propreté;force;1;0
+781;Bruit & calme;force;1;0
+781;Emplacement;force;1;0
+781;Literie & confort;force;1;0
+781;Personnel & accueil;mixte;1;1
+781;Propreté;mixte;1;1
+784;Bruit & calme;irritant;0;1
+784;Literie & confort;irritant;0;1
+784;Personnel & accueil;force;1;0
+784;Propreté;force;1;0
+785;Emplacement;force;1;0
+785;Salle de bain & eau;irritant;0;1
+785;Équipements & cuisine;irritant;0;1
+787;Propreté;force;1;0
+792;Propreté;irritant;0;1
+792;Salle de bain & eau;irritant;0;1
+792;État & décoration;irritant;0;1
+795;Emplacement;force;1;0
+795;Parking;irritant;0;1
+800;Emplacement;force;1;0
+800;Personnel & accueil;force;1;0
+800;Équipements & cuisine;force;1;0
+801;Emplacement;force;1;0
+801;Personnel & accueil;force;1;0
+803;Emplacement;force;1;0
+803;Personnel & accueil;force;1;0
+803;Propreté;force;1;0
+805;Emplacement;force;1;0
+806;Bruit & calme;force;1;0
+806;Check-in & communication;irritant;0;1
+806;Literie & confort;force;1;0
+806;Personnel & accueil;force;1;0
+806;Rapport qualité/prix;force;1;0
+807;Emplacement;force;1;0
+807;État & décoration;force;1;0
+808;Emplacement;force;1;0
+808;Espace & taille;irritant;0;1
+808;Parking;force;1;0
+808;Équipements & cuisine;irritant;0;1
+808;État & décoration;force;1;0
+810;Emplacement;force;1;0
+810;Personnel & accueil;force;1;0
+810;Propreté;force;1;0
+810;Salle de bain & eau;irritant;0;1
+810;Équipements & cuisine;mixte;1;1
+811;Bruit & calme;irritant;0;1
+811;Check-in & communication;irritant;0;1
+811;Emplacement;force;1;0
+811;Espace & taille;irritant;0;1
+811;Literie & confort;irritant;0;1
+811;Propreté;irritant;0;1
+811;Équipements & cuisine;irritant;0;1
+813;Bruit & calme;force;1;0
+813;Emplacement;force;1;0
+813;Literie & confort;irritant;0;1
+813;Parking;force;1;0
+813;Personnel & accueil;force;1;0
+813;État & décoration;force;1;0
+814;Check-in & communication;irritant;0;1
+814;Literie & confort;force;1;0
+814;Personnel & accueil;force;1;0
+815;Emplacement;force;1;0
+815;Literie & confort;force;1;0
+815;Personnel & accueil;force;1;0
+815;Propreté;force;1;0
+815;État & décoration;force;1;0
+816;Bruit & calme;irritant;0;1
+816;Emplacement;force;1;0
+816;Personnel & accueil;force;1;0
+816;Propreté;force;1;0
+816;Salle de bain & eau;irritant;0;1
+818;Emplacement;force;1;0
+818;Espace & taille;force;1;0
+821;Bruit & calme;force;1;0
+821;Personnel & accueil;force;1;0
+823;Emplacement;force;1;0
+823;Personnel & accueil;force;1;0
+823;Propreté;force;1;0
+825;Emplacement;force;1;0
+826;Équipements & cuisine;force;1;0
+826;État & décoration;force;1;0
+828;Literie & confort;force;1;0
+828;Salle de bain & eau;irritant;0;1
+828;État & décoration;irritant;0;1
+830;Literie & confort;irritant;0;1
+830;État & décoration;force;1;0
+831;Personnel & accueil;force;1;0
+831;Équipements & cuisine;force;1;0
+832;Bruit & calme;force;1;0
+832;Personnel & accueil;force;1;0
+832;Équipements & cuisine;force;1;0
+832;État & décoration;force;1;0
+834;Emplacement;force;1;0
+834;Personnel & accueil;force;1;0
+835;Personnel & accueil;force;1;0
+836;Personnel & accueil;force;1;0
+837;Bruit & calme;irritant;0;1
+837;Emplacement;force;1;0
+837;Espace & taille;force;1;0
+837;Équipements & cuisine;irritant;0;1
+838;Literie & confort;force;1;0
+839;État & décoration;irritant;0;1
+840;Emplacement;force;1;0
+840;Personnel & accueil;irritant;0;1
+841;Emplacement;force;1;0
+841;Personnel & accueil;force;1;0
+841;Propreté;force;1;0
+841;Équipements & cuisine;force;1;0
+844;Literie & confort;irritant;0;1
+844;Propreté;irritant;0;1
+845;Emplacement;force;1;0
+845;Personnel & accueil;force;1;0
+847;Emplacement;force;1;0
+847;Espace & taille;force;1;0
+847;Personnel & accueil;force;1;0
+847;Salle de bain & eau;irritant;0;1
+851;Literie & confort;force;1;0
+851;Propreté;force;1;0
+856;Emplacement;force;1;0
+856;Personnel & accueil;force;1;0
+857;Personnel & accueil;force;1;0
+857;Rapport qualité/prix;force;1;0
+858;État & décoration;force;1;0
+860;Emplacement;force;1;0
+860;Literie & confort;irritant;0;1
+860;Propreté;force;1;0
+860;État & décoration;force;1;0
+861;Emplacement;force;1;0
+861;Personnel & accueil;force;1;0
+865;Emplacement;force;1;0
+865;Propreté;irritant;0;1
+865;État & décoration;irritant;0;1
+869;Personnel & accueil;force;1;0
+873;Espace & taille;force;1;0
+873;Literie & confort;irritant;0;1
+873;Personnel & accueil;force;1;0
+873;Salle de bain & eau;irritant;0;1
+878;État & décoration;force;1;0
+879;Emplacement;force;1;0
+879;Literie & confort;irritant;0;1
+879;Parking;force;1;0
+881;Personnel & accueil;force;1;0
+884;Personnel & accueil;irritant;0;1
+884;Propreté;force;1;0
+884;Salle de bain & eau;irritant;0;1
+884;Équipements & cuisine;irritant;0;1
+884;État & décoration;irritant;0;1
+885;Bruit & calme;force;1;0
+885;Emplacement;force;1;0
+885;Propreté;force;1;0
+888;Emplacement;irritant;0;1
+888;Personnel & accueil;force;1;0
+888;Propreté;force;1;0
+888;État & décoration;force;1;0
+891;Literie & confort;force;1;0
+891;Personnel & accueil;force;1;0
+893;Emplacement;force;1;0
+893;Parking;force;1;0
+893;Personnel & accueil;force;1;0
+895;Bruit & calme;irritant;0;1
+895;Espace & taille;irritant;0;1
+895;Propreté;force;1;0
+897;Personnel & accueil;force;1;0
+898;Bruit & calme;force;1;0
+898;Literie & confort;force;1;0
+898;Personnel & accueil;force;1;0
+898;Propreté;force;1;0
+899;Emplacement;force;1;0
+899;Espace & taille;irritant;0;1
+899;Literie & confort;force;1;0
+899;Personnel & accueil;force;1;0
+899;Propreté;force;1;0
+899;Équipements & cuisine;force;1;0
+899;État & décoration;mixte;1;1
+901;Accès & signalétique;irritant;0;1
+901;Bruit & calme;force;1;0
+901;Emplacement;force;1;0
+901;Literie & confort;force;1;0
+901;Personnel & accueil;force;1;0
+901;Équipements & cuisine;force;1;0
+902;Personnel & accueil;force;1;0
+904;Literie & confort;force;1;0
+907;Personnel & accueil;force;1;0
+907;Équipements & cuisine;force;1;0
+908;Literie & confort;irritant;0;1
+908;Personnel & accueil;force;1;0
+908;Propreté;force;1;0
+909;Emplacement;force;1;0
+909;Personnel & accueil;force;1;0
+909;Propreté;force;1;0
+909;Équipements & cuisine;force;1;0
+909;État & décoration;force;1;0
+910;Emplacement;force;1;0
+910;Personnel & accueil;force;1;0
+910;Équipements & cuisine;force;1;0
+910;État & décoration;force;1;0
+911;Emplacement;force;1;0
+911;Équipements & cuisine;irritant;0;1
+914;Emplacement;force;1;0
+914;Personnel & accueil;force;1;0
+914;Propreté;irritant;0;1
+915;Emplacement;force;1;0
+915;Espace & taille;force;1;0
+915;Propreté;irritant;0;1
+915;État & décoration;irritant;0;1
+917;Personnel & accueil;force;1;0
+917;Rapport qualité/prix;force;1;0
+917;Salle de bain & eau;irritant;0;1
+919;Emplacement;force;1;0
+919;Espace & taille;force;1;0
+919;Literie & confort;force;1;0
+919;Rapport qualité/prix;force;1;0
+922;Emplacement;force;1;0
+924;Bruit & calme;irritant;0;1
+924;Check-in & communication;irritant;0;1
+924;Climatisation & chauffage;irritant;0;1
+924;Emplacement;mixte;1;1
+924;Parking;irritant;0;1
+924;Personnel & accueil;force;1;0
+924;Propreté;irritant;0;1
+924;Salle de bain & eau;irritant;0;1
+924;Wi-Fi & internet;irritant;0;1
+924;Équipements & cuisine;irritant;0;1
+924;État & décoration;force;1;0
+926;Bruit & calme;force;1;0
+926;Emplacement;force;1;0
+926;Personnel & accueil;irritant;0;1
+926;Équipements & cuisine;force;1;0
+928;Emplacement;force;1;0
+928;Personnel & accueil;force;1;0
+929;Emplacement;force;1;0
+929;Personnel & accueil;force;1;0
+929;Propreté;force;1;0
+929;Salle de bain & eau;irritant;0;1
+931;Climatisation & chauffage;force;1;0
+931;Literie & confort;irritant;0;1
+931;Parking;force;1;0
+931;Personnel & accueil;mixte;1;1
+931;Équipements & cuisine;irritant;0;1
+933;Personnel & accueil;force;1;0
+933;Propreté;force;1;0
+933;Équipements & cuisine;force;1;0
+934;Personnel & accueil;force;1;0
+940;Bruit & calme;irritant;0;1
+940;Climatisation & chauffage;irritant;0;1
+940;Emplacement;force;1;0
+942;Emplacement;force;1;0
+942;Literie & confort;force;1;0
+942;Propreté;force;1;0
+942;Wi-Fi & internet;irritant;0;1
+945;Emplacement;force;1;0
+945;Personnel & accueil;force;1;0
+945;Propreté;force;1;0
+947;Emplacement;force;1;0
+947;Personnel & accueil;force;1;0
+950;Literie & confort;force;1;0
+950;Parking;force;1;0
+950;Personnel & accueil;force;1;0
+950;État & décoration;force;1;0
+953;Check-in & communication;irritant;0;1
+953;Climatisation & chauffage;force;1;0
+953;Personnel & accueil;force;1;0
+953;Propreté;force;1;0
+953;Salle de bain & eau;irritant;0;1
+953;Équipements & cuisine;irritant;0;1
+955;Emplacement;force;1;0
+955;Personnel & accueil;force;1;0
+956;Emplacement;force;1;0
+956;Literie & confort;force;1;0
+956;Propreté;force;1;0
+956;Équipements & cuisine;force;1;0
+957;Accès & signalétique;irritant;0;1
+957;Check-in & communication;irritant;0;1
+957;Emplacement;irritant;0;1
+957;Personnel & accueil;irritant;0;1
+963;Bruit & calme;irritant;0;1
+963;Emplacement;force;1;0
+963;Personnel & accueil;irritant;0;1
+963;Propreté;irritant;0;1
+963;Équipements & cuisine;irritant;0;1
+966;Bruit & calme;irritant;0;1
+966;Emplacement;force;1;0
+966;Personnel & accueil;irritant;0;1
+966;État & décoration;irritant;0;1
+967;Emplacement;force;1;0
+967;Salle de bain & eau;irritant;0;1
+967;État & décoration;irritant;0;1
+968;Emplacement;force;1;0
+968;Literie & confort;force;1;0
+968;Propreté;irritant;0;1
+968;Équipements & cuisine;irritant;0;1
+971;Emplacement;force;1;0
+971;Literie & confort;irritant;0;1
+971;Personnel & accueil;force;1;0
+971;Rapport qualité/prix;irritant;0;1
+971;Équipements & cuisine;force;1;0
+971;État & décoration;irritant;0;1
+972;Accès & signalétique;irritant;0;1
+972;Emplacement;irritant;0;1
+972;Espace & taille;force;1;0
+972;Personnel & accueil;force;1;0
+972;Équipements & cuisine;force;1;0
+973;Check-in & communication;irritant;0;1
+973;Emplacement;force;1;0
+973;Espace & taille;mixte;1;1
+973;Parking;force;1;0
+973;Propreté;force;1;0
+973;Équipements & cuisine;force;1;0
+978;Emplacement;force;1;0
+978;Propreté;irritant;0;1
+978;Équipements & cuisine;irritant;0;1
+978;État & décoration;irritant;0;1
+979;Bruit & calme;irritant;0;1
+979;Check-in & communication;irritant;0;1
+979;Personnel & accueil;irritant;0;1
+980;Bruit & calme;irritant;0;1
+980;Emplacement;irritant;0;1
+980;Personnel & accueil;force;1;0
+981;Bruit & calme;irritant;0;1
+981;Emplacement;force;1;0
+981;Espace & taille;force;1;0
+981;Parking;force;1;0
+981;Propreté;irritant;0;1
+981;Salle de bain & eau;irritant;0;1
+983;Emplacement;force;1;0
+983;Espace & taille;irritant;0;1
+983;Personnel & accueil;force;1;0
+984;Bruit & calme;irritant;0;1
+984;Emplacement;force;1;0
+984;Espace & taille;force;1;0
+984;Literie & confort;force;1;0
+986;Emplacement;irritant;0;1
+988;Emplacement;force;1;0
+988;Parking;force;1;0
+988;Personnel & accueil;force;1;0
+988;Propreté;force;1;0
+988;Salle de bain & eau;irritant;0;1
+988;État & décoration;force;1;0
+990;Espace & taille;force;1;0
+990;Literie & confort;force;1;0
+990;Propreté;force;1;0
+990;Rapport qualité/prix;force;1;0
+990;Salle de bain & eau;irritant;0;1
+991;Literie & confort;force;1;0
+991;Propreté;force;1;0
+991;Salle de bain & eau;irritant;0;1
+991;Équipements & cuisine;mixte;1;1
+996;Bruit & calme;irritant;0;1
+996;Emplacement;force;1;0
+996;Espace & taille;force;1;0
+996;Personnel & accueil;force;1;0
+996;Propreté;force;1;0
+999;Literie & confort;force;1;0
+999;Équipements & cuisine;force;1;0
+1000;Bruit & calme;irritant;0;1
+1000;Emplacement;force;1;0
+1000;Espace & taille;force;1;0
+1000;Literie & confort;force;1;0
+1000;Propreté;force;1;0
+1000;Salle de bain & eau;irritant;0;1
+1000;État & décoration;irritant;0;1
+1001;Emplacement;force;1;0
+1001;Personnel & accueil;force;1;0
+1001;Propreté;force;1;0
+1001;Équipements & cuisine;mixte;1;1
+1003;Espace & taille;irritant;0;1
+1003;Personnel & accueil;force;1;0
+1006;Bruit & calme;irritant;0;1
+1006;État & décoration;force;1;0
+1007;Personnel & accueil;force;1;0
+1007;Wi-Fi & internet;irritant;0;1
+1010;Personnel & accueil;force;1;0
+1010;Propreté;force;1;0
+1010;Wi-Fi & internet;irritant;0;1
+1012;Accès & signalétique;irritant;0;1
+1012;Bruit & calme;irritant;0;1
+1012;Emplacement;irritant;0;1
+1012;Personnel & accueil;mixte;1;1
+1012;Propreté;force;1;0
+1014;Personnel & accueil;force;1;0
+1015;Espace & taille;force;1;0
+1015;Parking;force;1;0
+1016;Check-in & communication;force;1;0
+1016;Personnel & accueil;force;1;0
+1016;Rapport qualité/prix;force;1;0
+1020;Propreté;force;1;0
+1023;Accès & signalétique;irritant;0;1
+1023;Emplacement;force;1;0
+1023;Propreté;force;1;0
+1025;Emplacement;force;1;0
+1030;Climatisation & chauffage;irritant;0;1
+1030;Literie & confort;irritant;0;1
+1033;Accès & signalétique;irritant;0;1
+1033;Propreté;irritant;0;1
+1033;Salle de bain & eau;irritant;0;1
+1034;Emplacement;force;1;0
+1034;Literie & confort;force;1;0
+1039;Bruit & calme;irritant;0;1
+1039;Propreté;force;1;0
+1039;Équipements & cuisine;force;1;0
+1040;Espace & taille;force;1;0
+1040;Literie & confort;force;1;0
+1040;Salle de bain & eau;irritant;0;1
+1049;Propreté;force;1;0
+1049;Équipements & cuisine;irritant;0;1
+1051;Bruit & calme;irritant;0;1
+1051;Emplacement;force;1;0
+1051;Propreté;force;1;0
+1052;Climatisation & chauffage;irritant;0;1
+1052;Emplacement;force;1;0
+1052;Espace & taille;force;1;0
+1052;Propreté;irritant;0;1
+1052;Salle de bain & eau;irritant;0;1
+1053;Espace & taille;force;1;0
+1053;Parking;force;1;0
+1053;Personnel & accueil;force;1;0
+1054;Bruit & calme;force;1;0
+1054;Propreté;force;1;0
+1055;Emplacement;force;1;0
+1055;Propreté;force;1;0
+1055;État & décoration;force;1;0
+1061;Propreté;force;1;0
+1061;État & décoration;force;1;0
+1063;Personnel & accueil;force;1;0
+1063;Propreté;force;1;0
+1063;État & décoration;force;1;0
+1064;Espace & taille;force;1;0
+1064;Literie & confort;force;1;0
+1064;Parking;irritant;0;1
+1064;Personnel & accueil;force;1;0
+1064;Propreté;irritant;0;1
+1064;Salle de bain & eau;irritant;0;1
+1064;Équipements & cuisine;irritant;0;1
+1064;État & décoration;irritant;0;1
+1065;Bruit & calme;force;1;0
+1065;Literie & confort;force;1;0
+1065;Propreté;force;1;0
+1065;Équipements & cuisine;force;1;0
+1065;État & décoration;force;1;0
+1066;Emplacement;force;1;0
+1066;Équipements & cuisine;force;1;0
+1068;Personnel & accueil;force;1;0
+1069;Emplacement;force;1;0
+1069;Literie & confort;force;1;0
+1070;Bruit & calme;irritant;0;1
+1070;Emplacement;force;1;0
+1070;Personnel & accueil;force;1;0
+1071;Personnel & accueil;force;1;0
+1071;Propreté;force;1;0
+1075;Emplacement;force;1;0
+1075;Propreté;force;1;0
+1076;Bruit & calme;irritant;0;1
+1076;Personnel & accueil;force;1;0
+1076;Propreté;force;1;0
+1076;Équipements & cuisine;force;1;0
+1077;Emplacement;force;1;0
+1077;Personnel & accueil;force;1;0
+1077;Propreté;force;1;0
+1079;Literie & confort;force;1;0
+1079;Personnel & accueil;force;1;0
+1079;Propreté;force;1;0
+1080;Personnel & accueil;force;1;0
+1081;Bruit & calme;irritant;0;1
+1081;Personnel & accueil;force;1;0
+1081;Propreté;force;1;0
+1081;Rapport qualité/prix;force;1;0
+1083;Personnel & accueil;force;1;0
+1083;Propreté;force;1;0
+1086;Literie & confort;force;1;0
+1086;Personnel & accueil;force;1;0
+1086;Propreté;force;1;0
+1089;Emplacement;force;1;0
+1089;Personnel & accueil;irritant;0;1
+1089;Propreté;force;1;0
+1090;Personnel & accueil;force;1;0
+1090;Propreté;force;1;0
+1093;Espace & taille;force;1;0
+1095;Emplacement;force;1;0
+1095;Personnel & accueil;force;1;0
+1095;Équipements & cuisine;force;1;0
+1099;Check-in & communication;force;1;0
+1099;Personnel & accueil;force;1;0
+1102;Personnel & accueil;force;1;0
+1103;Bruit & calme;irritant;0;1
+1103;Espace & taille;force;1;0
+1103;Literie & confort;force;1;0
+1103;Propreté;force;1;0
+1103;État & décoration;force;1;0
+1104;Rapport qualité/prix;force;1;0
+1106;Emplacement;force;1;0
+1106;Espace & taille;force;1;0
+1106;Literie & confort;force;1;0
+1106;Personnel & accueil;force;1;0
+1106;Propreté;force;1;0
+1106;Équipements & cuisine;force;1;0
+1107;Propreté;force;1;0
+1107;État & décoration;force;1;0
+1109;Check-in & communication;force;1;0
+1109;Espace & taille;force;1;0
+1109;Parking;force;1;0
+1109;Personnel & accueil;force;1;0
+1109;Propreté;force;1;0
+1109;Équipements & cuisine;irritant;0;1
+1109;État & décoration;force;1;0
+1112;Emplacement;force;1;0
+1117;Emplacement;force;1;0
+1117;Espace & taille;force;1;0
+1117;Équipements & cuisine;irritant;0;1
+1119;Personnel & accueil;force;1;0
+1119;Propreté;force;1;0
+1119;Salle de bain & eau;irritant;0;1
+1121;Check-in & communication;force;1;0
+1121;Emplacement;force;1;0
+1121;Literie & confort;force;1;0
+1121;Personnel & accueil;force;1;0
+1121;Propreté;force;1;0
+1121;Équipements & cuisine;force;1;0
+1121;État & décoration;force;1;0
+1122;Climatisation & chauffage;irritant;0;1
+1125;Emplacement;force;1;0
+1125;Personnel & accueil;force;1;0
+1125;Propreté;force;1;0
+1135;Emplacement;force;1;0
+1135;État & décoration;force;1;0
+1138;Personnel & accueil;irritant;0;1
+1140;Bruit & calme;irritant;0;1
+1140;Personnel & accueil;force;1;0
+1140;Propreté;force;1;0
+1140;État & décoration;force;1;0
+1141;Espace & taille;irritant;0;1
+1142;Bruit & calme;irritant;0;1
+1142;Literie & confort;force;1;0
+1142;Personnel & accueil;force;1;0
+1142;Propreté;force;1;0
+1143;Personnel & accueil;force;1;0
+1143;Salle de bain & eau;irritant;0;1
+1143;État & décoration;irritant;0;1
+1144;Bruit & calme;force;1;0
+1144;Emplacement;force;1;0
+1144;Espace & taille;force;1;0
+1144;Personnel & accueil;force;1;0
+1144;Propreté;force;1;0
+1150;Personnel & accueil;force;1;0
+1151;Personnel & accueil;force;1;0
+1152;Emplacement;force;1;0
+1152;Rapport qualité/prix;force;1;0
+1157;Propreté;force;1;0
+1158;Check-in & communication;force;1;0
+1158;Literie & confort;force;1;0
+1158;Personnel & accueil;force;1;0
+1158;Propreté;force;1;0
+1158;Équipements & cuisine;force;1;0
+1160;Literie & confort;force;1;0
+1160;Personnel & accueil;force;1;0
+1160;Propreté;force;1;0
+1160;Équipements & cuisine;force;1;0
+1162;Personnel & accueil;force;1;0
+1163;Bruit & calme;force;1;0
+1163;Emplacement;force;1;0
+1163;Literie & confort;force;1;0
+1163;Personnel & accueil;force;1;0
+1163;Propreté;force;1;0
+1163;Équipements & cuisine;force;1;0
+1167;Climatisation & chauffage;irritant;0;1
+1167;État & décoration;force;1;0
+1169;Personnel & accueil;force;1;0
+1169;Équipements & cuisine;irritant;0;1
+1169;État & décoration;irritant;0;1
+1170;Personnel & accueil;force;1;0
+1172;Accès & signalétique;irritant;0;1
+1172;Espace & taille;irritant;0;1
+1172;Literie & confort;force;1;0
+1172;Personnel & accueil;force;1;0
+1172;Propreté;force;1;0
+1172;État & décoration;irritant;0;1
+1173;Emplacement;force;1;0
+1173;Personnel & accueil;irritant;0;1
+1173;Propreté;irritant;0;1
+1173;État & décoration;irritant;0;1
+1174;Accès & signalétique;force;1;0
+1174;Check-in & communication;force;1;0
+1174;Literie & confort;force;1;0
+1174;Personnel & accueil;force;1;0
+1174;Propreté;force;1;0
+1174;Équipements & cuisine;force;1;0
+1175;Personnel & accueil;irritant;0;1
+1176;Bruit & calme;irritant;0;1
+1176;Emplacement;force;1;0
+1176;Salle de bain & eau;irritant;0;1
+1176;Équipements & cuisine;irritant;0;1
+1176;État & décoration;irritant;0;1
+1182;Bruit & calme;irritant;0;1
+1182;Espace & taille;force;1;0
+1182;Équipements & cuisine;irritant;0;1
+1187;Espace & taille;force;1;0
+1187;Personnel & accueil;force;1;0
+1187;Propreté;force;1;0
+1187;État & décoration;force;1;0
+1188;Accès & signalétique;irritant;0;1
+1188;Check-in & communication;mixte;1;1
+1188;Emplacement;force;1;0
+1188;Espace & taille;irritant;0;1
+1188;Personnel & accueil;force;1;0
+1188;Propreté;force;1;0
+1188;Salle de bain & eau;irritant;0;1
+1188;Wi-Fi & internet;force;1;0
+1188;État & décoration;irritant;0;1
+1189;Bruit & calme;irritant;0;1
+1189;Emplacement;force;1;0
+1189;Literie & confort;force;1;0
+1189;Salle de bain & eau;irritant;0;1
+1189;Équipements & cuisine;irritant;0;1
+1195;Emplacement;force;1;0
+1195;Literie & confort;irritant;0;1
+1195;Équipements & cuisine;irritant;0;1
+1196;Emplacement;force;1;0
+1196;Literie & confort;force;1;0
+1198;Emplacement;force;1;0
+1198;Propreté;force;1;0
+1203;Check-in & communication;irritant;0;1
+1203;Personnel & accueil;irritant;0;1
+1206;Propreté;force;1;0
+1206;Salle de bain & eau;irritant;0;1
+1206;État & décoration;force;1;0
+1209;Check-in & communication;force;1;0
+1209;Literie & confort;force;1;0
+1209;Personnel & accueil;force;1;0
+1209;Propreté;force;1;0
+1209;Salle de bain & eau;mixte;1;1
+1214;Bruit & calme;force;1;0
+1214;Emplacement;force;1;0
+1214;Personnel & accueil;force;1;0
+1216;Check-in & communication;force;1;0
+1216;Emplacement;force;1;0
+1216;Personnel & accueil;force;1;0
+1217;Personnel & accueil;force;1;0
+1223;Emplacement;force;1;0
+1223;Personnel & accueil;force;1;0
+1223;Propreté;force;1;0
+1223;Rapport qualité/prix;irritant;0;1
+1229;Emplacement;force;1;0
+1229;Personnel & accueil;force;1;0
+1229;Propreté;force;1;0
+1229;État & décoration;force;1;0
+1231;Climatisation & chauffage;irritant;0;1
+1231;Salle de bain & eau;irritant;0;1
+1232;Emplacement;force;1;0
+1232;Literie & confort;force;1;0
+1232;Personnel & accueil;force;1;0
+1232;Équipements & cuisine;irritant;0;1
+1233;Salle de bain & eau;force;1;0
+1233;Équipements & cuisine;irritant;0;1
+1237;Literie & confort;force;1;0
+1237;Personnel & accueil;mixte;1;1
+1237;Propreté;force;1;0
+1237;Équipements & cuisine;force;1;0
+1239;Climatisation & chauffage;irritant;0;1
+1239;Salle de bain & eau;irritant;0;1
+1244;Propreté;force;1;0
+1245;Personnel & accueil;force;1;0
+1248;Salle de bain & eau;irritant;0;1
+1250;Espace & taille;force;1;0
+1250;Personnel & accueil;force;1;0
+1250;Propreté;force;1;0
+1251;Emplacement;force;1;0
+1251;Espace & taille;force;1;0
+1251;Personnel & accueil;force;1;0
+1252;Check-in & communication;force;1;0
+1252;Propreté;force;1;0
+1255;Emplacement;force;1;0
+1255;Personnel & accueil;force;1;0
+1256;Emplacement;force;1;0
+1256;Espace & taille;force;1;0
+1256;Personnel & accueil;force;1;0
+1256;Propreté;force;1;0
+1256;État & décoration;force;1;0
+1258;Accès & signalétique;force;1;0
+1258;Check-in & communication;irritant;0;1
+1258;Emplacement;force;1;0
+1258;Personnel & accueil;mixte;1;1
+1258;Propreté;irritant;0;1
+1259;Emplacement;force;1;0
+1259;Propreté;force;1;0
+1259;Rapport qualité/prix;force;1;0
+1260;Espace & taille;irritant;0;1
+1263;Personnel & accueil;force;1;0
+1267;Emplacement;force;1;0
+1267;Propreté;force;1;0
+1268;Bruit & calme;force;1;0
+1268;Emplacement;force;1;0
+1268;Personnel & accueil;force;1;0
+1268;Propreté;force;1;0
+1268;Salle de bain & eau;irritant;0;1
+1268;Wi-Fi & internet;force;1;0
+1268;Équipements & cuisine;irritant;0;1
+1269;Propreté;irritant;0;1
+1275;Emplacement;force;1;0
+1275;Literie & confort;force;1;0
+1275;Personnel & accueil;force;1;0
+1275;Propreté;force;1;0
+1275;Rapport qualité/prix;force;1;0
+1277;Personnel & accueil;force;1;0
+1278;Emplacement;force;1;0
+1278;Personnel & accueil;force;1;0
+1278;Propreté;force;1;0
+1279;Emplacement;force;1;0
+1279;Espace & taille;force;1;0
+1279;Literie & confort;force;1;0
+1279;Personnel & accueil;mixte;1;1
+1279;Propreté;mixte;1;1
+1279;Salle de bain & eau;irritant;0;1
+1279;Équipements & cuisine;irritant;0;1
+1280;Personnel & accueil;force;1;0
+1285;Personnel & accueil;force;1;0
+1286;Personnel & accueil;force;1;0
+1288;Personnel & accueil;force;1;0
+1299;Personnel & accueil;force;1;0
+1300;Bruit & calme;irritant;0;1
+1300;Check-in & communication;irritant;0;1
+1300;Emplacement;irritant;0;1
+1300;Personnel & accueil;mixte;1;1
+1301;Personnel & accueil;force;1;0
+1301;Propreté;force;1;0
+1302;Bruit & calme;force;1;0
+1302;Emplacement;force;1;0
+1302;Literie & confort;irritant;0;1
+1302;Personnel & accueil;force;1;0
+1302;Salle de bain & eau;irritant;0;1
+1302;Équipements & cuisine;mixte;1;1
+1304;Bruit & calme;irritant;0;1
+1304;Check-in & communication;irritant;0;1
+1304;Emplacement;force;1;0
+1304;Literie & confort;force;1;0
+1304;Personnel & accueil;irritant;0;1
+1304;Propreté;force;1;0
+1304;Équipements & cuisine;force;1;0
+1305;Emplacement;force;1;0
+1305;Personnel & accueil;force;1;0
+1306;Emplacement;force;1;0
+1306;Personnel & accueil;force;1;0
+1307;Literie & confort;force;1;0
+1307;Personnel & accueil;force;1;0
+1307;Propreté;force;1;0
+1307;Équipements & cuisine;force;1;0
+1310;Rapport qualité/prix;irritant;0;1
+1311;Personnel & accueil;force;1;0
+1312;Personnel & accueil;force;1;0
+1312;Propreté;force;1;0
+1312;Équipements & cuisine;force;1;0
+1316;Emplacement;force;1;0
+1316;Literie & confort;force;1;0
+1316;Personnel & accueil;mixte;1;1
+1316;Propreté;force;1;0
+1316;Équipements & cuisine;force;1;0
+1316;État & décoration;force;1;0
+1317;Literie & confort;irritant;0;1
+1318;Personnel & accueil;force;1;0
+1319;Personnel & accueil;force;1;0
+1319;Salle de bain & eau;irritant;0;1
+1320;Bruit & calme;irritant;0;1
+1320;Propreté;force;1;0
+1322;Emplacement;force;1;0
+1322;Personnel & accueil;force;1;0
+1323;Emplacement;force;1;0
+1323;Literie & confort;force;1;0
+1323;Personnel & accueil;force;1;0
+1323;Propreté;force;1;0
+1325;Emplacement;force;1;0
+1325;Parking;force;1;0
+1325;Personnel & accueil;force;1;0
+1325;Équipements & cuisine;force;1;0
+1326;Bruit & calme;force;1;0
+1326;Emplacement;force;1;0
+1326;Personnel & accueil;force;1;0
+1326;Équipements & cuisine;irritant;0;1
+1326;État & décoration;force;1;0
+1327;Emplacement;force;1;0
+1327;Personnel & accueil;force;1;0
+1331;Emplacement;force;1;0
+1332;Accès & signalétique;irritant;0;1
+1332;Personnel & accueil;force;1;0
+1334;Propreté;force;1;0
+1335;Bruit & calme;force;1;0
+1335;Check-in & communication;force;1;0
+1335;Emplacement;force;1;0
+1335;Espace & taille;irritant;0;1
+1335;Personnel & accueil;force;1;0
+1335;Wi-Fi & internet;irritant;0;1
+1335;Équipements & cuisine;force;1;0
+1339;Propreté;force;1;0
+1342;Propreté;force;1;0
+1343;Personnel & accueil;mixte;1;1
+1345;Bruit & calme;irritant;0;1
+1345;Climatisation & chauffage;force;1;0
+1345;Literie & confort;force;1;0
+1345;Salle de bain & eau;irritant;0;1
+1347;Emplacement;force;1;0
+1347;Personnel & accueil;force;1;0
+1347;Propreté;force;1;0
+1348;Emplacement;force;1;0
+1348;Personnel & accueil;force;1;0
+1348;Propreté;force;1;0
+1348;Équipements & cuisine;force;1;0
+1350;Propreté;force;1;0
+1352;Emplacement;force;1;0
+1352;Literie & confort;force;1;0
+1352;Rapport qualité/prix;force;1;0
+1354;Personnel & accueil;force;1;0
+1355;Personnel & accueil;force;1;0
+1355;Salle de bain & eau;irritant;0;1
+1355;Équipements & cuisine;force;1;0
+1357;Bruit & calme;irritant;0;1
+1357;Check-in & communication;irritant;0;1
+1357;Literie & confort;irritant;0;1
+1357;Personnel & accueil;force;1;0
+1357;Propreté;force;1;0
+1357;État & décoration;force;1;0
+1358;Accès & signalétique;irritant;0;1
+1358;Bruit & calme;irritant;0;1
+1358;Emplacement;force;1;0
+1358;Personnel & accueil;irritant;0;1
+1360;Bruit & calme;irritant;0;1
+1360;Emplacement;force;1;0
+1360;Espace & taille;force;1;0
+1360;Wi-Fi & internet;irritant;0;1
+1360;Équipements & cuisine;irritant;0;1
+1363;Emplacement;force;1;0
+1363;Espace & taille;force;1;0
+1363;Literie & confort;force;1;0
+1365;Check-in & communication;irritant;0;1
+1365;Emplacement;force;1;0
+1365;Personnel & accueil;force;1;0
+1365;Propreté;irritant;0;1
+1365;Équipements & cuisine;mixte;1;1
+1366;Climatisation & chauffage;force;1;0
+1366;Emplacement;force;1;0
+1366;Literie & confort;force;1;0
+1366;Propreté;force;1;0
+1368;Bruit & calme;irritant;0;1
+1368;Emplacement;force;1;0
+1368;Personnel & accueil;force;1;0
+1368;Propreté;force;1;0
+1372;Bruit & calme;mixte;1;1
+1372;Emplacement;force;1;0
+1372;État & décoration;force;1;0
+1375;Propreté;force;1;0
+1375;État & décoration;force;1;0
+1376;Emplacement;force;1;0
+1377;Emplacement;force;1;0
+1377;Propreté;force;1;0
+1377;État & décoration;force;1;0
+1380;Personnel & accueil;force;1;0
+1385;Emplacement;force;1;0
+1386;Climatisation & chauffage;force;1;0
+1386;Literie & confort;force;1;0
+1386;Propreté;force;1;0
+1386;Équipements & cuisine;mixte;1;1
+1387;Espace & taille;irritant;0;1
+1387;Personnel & accueil;force;1;0
+1387;État & décoration;irritant;0;1
+1388;Emplacement;force;1;0
+1390;Emplacement;force;1;0
+1390;Literie & confort;force;1;0
+1390;Personnel & accueil;force;1;0
+1390;Propreté;force;1;0
+1390;État & décoration;force;1;0
+1393;Emplacement;force;1;0
+1394;Bruit & calme;force;1;0
+1394;Emplacement;force;1;0
+1394;Propreté;force;1;0
+1395;Personnel & accueil;force;1;0
+1395;Propreté;force;1;0
+1397;Personnel & accueil;force;1;0
+1397;Propreté;force;1;0
+1399;Emplacement;force;1;0
+1399;Propreté;force;1;0
+1399;Rapport qualité/prix;irritant;0;1
+1401;Emplacement;force;1;0
+1401;Propreté;irritant;0;1
+1405;Literie & confort;force;1;0
+1405;Personnel & accueil;mixte;1;1
+1408;Emplacement;force;1;0
+1411;Check-in & communication;force;1;0
+1412;Accès & signalétique;force;1;0
+1412;Propreté;irritant;0;1
+1414;Emplacement;force;1;0
+1414;Espace & taille;irritant;0;1
+1414;Personnel & accueil;force;1;0
+1414;Équipements & cuisine;irritant;0;1
+1416;Propreté;force;1;0
+1422;Check-in & communication;irritant;0;1
+1422;Emplacement;force;1;0
+1422;Parking;force;1;0
+1422;Personnel & accueil;force;1;0
+1422;Équipements & cuisine;irritant;0;1
+1422;État & décoration;force;1;0
+1428;Bruit & calme;irritant;0;1
+1428;Personnel & accueil;irritant;0;1
+1428;Salle de bain & eau;irritant;0;1
+1430;Bruit & calme;irritant;0;1
+1430;Personnel & accueil;force;1;0
+1430;Équipements & cuisine;force;1;0
+1431;Bruit & calme;irritant;0;1
+1431;Emplacement;force;1;0
+1431;Personnel & accueil;force;1;0
+1431;Propreté;force;1;0
+1431;Équipements & cuisine;force;1;0
+1434;Check-in & communication;irritant;0;1
+1434;Emplacement;force;1;0
+1434;Literie & confort;force;1;0
+1434;Propreté;irritant;0;1
+1435;Personnel & accueil;force;1;0
+1435;Propreté;force;1;0
+1436;Emplacement;force;1;0
+1436;Personnel & accueil;irritant;0;1
+1436;Équipements & cuisine;irritant;0;1
+1437;Personnel & accueil;force;1;0
+1439;Emplacement;force;1;0
+1439;Propreté;force;1;0
+1440;Accès & signalétique;irritant;0;1
+1440;Emplacement;irritant;0;1
+1440;Salle de bain & eau;mixte;1;1
+1440;Équipements & cuisine;mixte;1;1
+1441;Accès & signalétique;irritant;0;1
+1441;Emplacement;irritant;0;1
+1442;Emplacement;force;1;0
+1442;Espace & taille;force;1;0
+1442;Personnel & accueil;force;1;0
+1442;Propreté;force;1;0
+1442;Équipements & cuisine;force;1;0
+1443;Literie & confort;irritant;0;1
+1443;Rapport qualité/prix;irritant;0;1
+1443;Équipements & cuisine;irritant;0;1
+1444;Check-in & communication;irritant;0;1
+1444;Emplacement;force;1;0
+1444;Literie & confort;irritant;0;1
+1444;Personnel & accueil;irritant;0;1
+1446;Literie & confort;force;1;0
+1446;Personnel & accueil;force;1;0
+1446;Propreté;force;1;0
+1446;Équipements & cuisine;force;1;0
+1447;Emplacement;force;1;0
+1457;Literie & confort;irritant;0;1
+1458;Espace & taille;force;1;0
+1458;Propreté;force;1;0
+1458;Équipements & cuisine;force;1;0
+1459;Emplacement;force;1;0
+1460;Literie & confort;irritant;0;1
+1460;Parking;irritant;0;1
+1460;Personnel & accueil;irritant;0;1
+1460;Wi-Fi & internet;irritant;0;1
+1465;Parking;mixte;1;1
+1465;Personnel & accueil;mixte;1;1
+1465;Équipements & cuisine;force;1;0
+1466;Emplacement;force;1;0
+1466;Propreté;force;1;0
+1466;Salle de bain & eau;irritant;0;1
+1466;État & décoration;force;1;0
+1468;Check-in & communication;force;1;0
+1468;Emplacement;force;1;0
+1468;Rapport qualité/prix;force;1;0
+1470;Emplacement;force;1;0
+1470;Équipements & cuisine;irritant;0;1
+1476;Climatisation & chauffage;mixte;1;1
+1476;Emplacement;force;1;0
+1476;Personnel & accueil;irritant;0;1
+1476;Propreté;irritant;0;1
+1476;Rapport qualité/prix;irritant;0;1
+1476;Salle de bain & eau;irritant;0;1
+1476;Équipements & cuisine;irritant;0;1
+1476;État & décoration;irritant;0;1
+1478;Emplacement;force;1;0
+1478;Propreté;irritant;0;1
+1478;Salle de bain & eau;irritant;0;1
+1480;Emplacement;force;1;0
+1480;Propreté;force;1;0
+1482;Espace & taille;force;1;0
+1482;Personnel & accueil;force;1;0
+1483;Emplacement;force;1;0
+1483;État & décoration;irritant;0;1
+1486;Emplacement;force;1;0
+1486;Personnel & accueil;force;1;0
+1486;Propreté;force;1;0
+1486;Wi-Fi & internet;force;1;0
+1488;Emplacement;force;1;0
+1489;Propreté;force;1;0
+1490;Emplacement;force;1;0
+1490;Personnel & accueil;force;1;0
+1491;Personnel & accueil;irritant;0;1
+1499;Emplacement;force;1;0
+1499;Literie & confort;irritant;0;1
+1499;Personnel & accueil;force;1;0
+1499;Salle de bain & eau;irritant;0;1
+1499;État & décoration;irritant;0;1
+1500;Emplacement;force;1;0
+1500;Literie & confort;irritant;0;1
+1500;Personnel & accueil;force;1;0
+1500;Salle de bain & eau;irritant;0;1
+1500;Équipements & cuisine;irritant;0;1
+1501;Literie & confort;force;1;0
+1501;Propreté;force;1;0
+1502;Emplacement;force;1;0
+1503;Literie & confort;irritant;0;1
+1503;Salle de bain & eau;irritant;0;1
+1503;État & décoration;irritant;0;1
+1505;Climatisation & chauffage;irritant;0;1
+1505;Parking;irritant;0;1
+1505;Rapport qualité/prix;irritant;0;1
+1506;Emplacement;force;1;0
+1506;Propreté;force;1;0
+1506;Salle de bain & eau;irritant;0;1
+1506;Équipements & cuisine;irritant;0;1
+1507;Bruit & calme;force;1;0
+1507;Emplacement;force;1;0
+1507;Rapport qualité/prix;force;1;0
+1507;Équipements & cuisine;force;1;0
+1507;État & décoration;force;1;0
+1508;Espace & taille;irritant;0;1
+1508;Salle de bain & eau;irritant;0;1
+1508;État & décoration;force;1;0
+1509;Personnel & accueil;force;1;0
+1509;Propreté;force;1;0
+1515;Climatisation & chauffage;force;1;0
+1515;Emplacement;force;1;0
+1515;Propreté;force;1;0
+1515;Équipements & cuisine;irritant;0;1
+1515;État & décoration;force;1;0
+1520;Emplacement;force;1;0
+1520;Personnel & accueil;force;1;0
+1520;Équipements & cuisine;force;1;0
+1522;Personnel & accueil;force;1;0
+1522;Propreté;force;1;0
+1528;Emplacement;force;1;0
+1528;Personnel & accueil;irritant;0;1
+1528;Équipements & cuisine;force;1;0
+1529;Check-in & communication;mixte;1;1
+1529;Espace & taille;force;1;0
+1529;Literie & confort;force;1;0
+1529;Personnel & accueil;mixte;1;1
+1529;Propreté;force;1;0
+1529;Équipements & cuisine;mixte;1;1
+1530;Emplacement;force;1;0
+1530;Propreté;irritant;0;1
+1531;Emplacement;force;1;0
+1531;Équipements & cuisine;force;1;0
+1531;État & décoration;force;1;0
+1532;Personnel & accueil;force;1;0
+1535;Bruit & calme;irritant;0;1
+1535;Emplacement;force;1;0
+1535;Literie & confort;irritant;0;1
+1535;Parking;force;1;0
+1535;Personnel & accueil;force;1;0
+1535;Propreté;force;1;0
+1537;Emplacement;force;1;0
+1539;Bruit & calme;force;1;0
+1539;Check-in & communication;force;1;0
+1539;Emplacement;force;1;0
+1540;Emplacement;force;1;0
+1540;Personnel & accueil;force;1;0
+1540;Propreté;force;1;0
+1540;Équipements & cuisine;irritant;0;1
+1541;Emplacement;force;1;0
+1541;Literie & confort;irritant;0;1
+1541;Personnel & accueil;force;1;0
+1541;Propreté;force;1;0
+1542;Emplacement;force;1;0
+1542;Personnel & accueil;force;1;0
+1542;Propreté;force;1;0
+1542;Rapport qualité/prix;force;1;0
+1544;Emplacement;force;1;0
+1544;Literie & confort;irritant;0;1
+1544;Personnel & accueil;force;1;0
+1544;Salle de bain & eau;irritant;0;1
+1544;Équipements & cuisine;irritant;0;1
+1545;Accès & signalétique;irritant;0;1
+1546;Emplacement;force;1;0
+1547;Bruit & calme;force;1;0
+1547;Espace & taille;force;1;0
+1547;Literie & confort;force;1;0
+1547;Équipements & cuisine;irritant;0;1
+1551;Personnel & accueil;force;1;0
+1552;Bruit & calme;force;1;0
+1552;Emplacement;force;1;0
+1552;Literie & confort;force;1;0
+1552;Équipements & cuisine;force;1;0
+1553;Espace & taille;irritant;0;1
+1553;Salle de bain & eau;irritant;0;1
+1554;Emplacement;force;1;0
+1554;Personnel & accueil;force;1;0
+1554;Propreté;force;1;0
+1555;Bruit & calme;irritant;0;1
+1555;Emplacement;force;1;0
+1555;Personnel & accueil;force;1;0
+1557;Bruit & calme;mixte;1;1
+1557;Literie & confort;irritant;0;1
+1557;Personnel & accueil;force;1;0
+1557;Propreté;force;1;0
+1557;État & décoration;irritant;0;1
+1559;Bruit & calme;mixte;1;1
+1559;Emplacement;force;1;0
+1559;Propreté;force;1;0
+1559;Salle de bain & eau;mixte;1;1
+1560;Emplacement;force;1;0
+1560;Personnel & accueil;force;1;0
+1560;Rapport qualité/prix;force;1;0
+1560;Équipements & cuisine;irritant;0;1
+1560;État & décoration;irritant;0;1
+1562;Emplacement;force;1;0
+1562;Literie & confort;force;1;0
+1562;Personnel & accueil;force;1;0
+1562;Propreté;force;1;0
+1562;État & décoration;force;1;0
+1563;Literie & confort;force;1;0
+1563;Personnel & accueil;force;1;0
+1563;Rapport qualité/prix;force;1;0
+1564;Bruit & calme;force;1;0
+1564;Emplacement;force;1;0
+1564;Espace & taille;force;1;0
+1564;Propreté;force;1;0
+1565;Personnel & accueil;force;1;0
+1565;Propreté;force;1;0
+1566;Emplacement;force;1;0
+1566;Salle de bain & eau;irritant;0;1
+1567;Personnel & accueil;force;1;0
+1568;Emplacement;force;1;0
+1568;Personnel & accueil;force;1;0
+1568;Propreté;force;1;0
+1571;Emplacement;force;1;0
+1571;Espace & taille;force;1;0
+1571;Personnel & accueil;force;1;0
+1571;Propreté;force;1;0
+1572;Emplacement;force;1;0
+1572;Personnel & accueil;force;1;0
+1572;Propreté;force;1;0
+1573;Emplacement;force;1;0
+1573;Personnel & accueil;force;1;0
+1573;Propreté;force;1;0
+1574;Check-in & communication;irritant;0;1
+1574;Emplacement;force;1;0
+1574;Espace & taille;irritant;0;1
+1574;Salle de bain & eau;irritant;0;1
+1574;Équipements & cuisine;irritant;0;1
+1575;Emplacement;force;1;0
+1575;Propreté;force;1;0
+1575;Équipements & cuisine;irritant;0;1
+1580;Emplacement;force;1;0
+1580;Rapport qualité/prix;irritant;0;1
+1582;Emplacement;force;1;0
+1582;Espace & taille;force;1;0
+1582;Literie & confort;force;1;0
+1583;Emplacement;force;1;0
+1583;Literie & confort;irritant;0;1
+1583;Salle de bain & eau;irritant;0;1
+1583;Équipements & cuisine;irritant;0;1
+1583;État & décoration;irritant;0;1
+1586;Propreté;force;1;0
+1586;Rapport qualité/prix;irritant;0;1
+1587;Bruit & calme;irritant;0;1
+1587;Emplacement;force;1;0
+1587;Literie & confort;irritant;0;1
+1588;Literie & confort;force;1;0
+1588;Personnel & accueil;force;1;0
+1590;Check-in & communication;force;1;0
+1590;Emplacement;force;1;0
+1590;Espace & taille;mixte;1;1
+1590;Literie & confort;irritant;0;1
+1590;Personnel & accueil;mixte;1;1
+1590;Propreté;irritant;0;1
+1590;Salle de bain & eau;irritant;0;1
+1590;Équipements & cuisine;irritant;0;1
+1592;Literie & confort;force;1;0
+1592;Personnel & accueil;force;1;0
+1592;Propreté;force;1;0
+1593;Literie & confort;force;1;0
+1593;Personnel & accueil;force;1;0
+1593;Rapport qualité/prix;irritant;0;1
+1593;Équipements & cuisine;irritant;0;1
+1595;Salle de bain & eau;irritant;0;1
+1596;Check-in & communication;mixte;1;1
+1596;Emplacement;force;1;0
+1596;Parking;force;1;0
+1596;Personnel & accueil;force;1;0
+1596;Propreté;force;1;0
+1596;Rapport qualité/prix;irritant;0;1
+1598;Emplacement;force;1;0
+1598;Personnel & accueil;force;1;0
+1598;Propreté;force;1;0
+1598;Équipements & cuisine;force;1;0
+1599;Équipements & cuisine;irritant;0;1
+1600;Emplacement;force;1;0
+1600;Personnel & accueil;force;1;0
+1600;Propreté;force;1;0
+1601;Personnel & accueil;force;1;0
+1602;Emplacement;force;1;0
+1602;Propreté;force;1;0
+1603;Emplacement;force;1;0
+1607;Check-in & communication;force;1;0
+1607;Emplacement;force;1;0
+1607;Espace & taille;force;1;0
+1607;Personnel & accueil;force;1;0
+1607;Propreté;force;1;0
+1607;Équipements & cuisine;force;1;0
+1608;Parking;force;1;0
+1608;Personnel & accueil;force;1;0
+1608;Propreté;force;1;0
+1610;Propreté;force;1;0
+1610;Rapport qualité/prix;irritant;0;1
+1610;Équipements & cuisine;irritant;0;1
+1610;État & décoration;irritant;0;1
+1612;Personnel & accueil;force;1;0
+1613;Bruit & calme;irritant;0;1
+1613;Personnel & accueil;force;1;0
+1613;Propreté;force;1;0
+1614;Propreté;force;1;0
+1615;Check-in & communication;force;1;0
+1615;Personnel & accueil;force;1;0
+1615;Propreté;force;1;0
+1616;Check-in & communication;force;1;0
+1616;Emplacement;force;1;0
+1616;Literie & confort;force;1;0
+1616;Personnel & accueil;force;1;0
+1616;Propreté;force;1;0
+1616;Équipements & cuisine;force;1;0
+1622;Espace & taille;force;1;0
+1622;Literie & confort;force;1;0
+1622;Parking;irritant;0;1
+1622;Propreté;force;1;0
+1623;Emplacement;force;1;0
+1626;Bruit & calme;force;1;0
+1626;Personnel & accueil;force;1;0
+1626;Propreté;force;1;0
+1628;Emplacement;force;1;0
+1628;Personnel & accueil;force;1;0
+1628;Propreté;force;1;0
+1629;Check-in & communication;force;1;0
+1629;Emplacement;force;1;0
+1629;Personnel & accueil;force;1;0
+1629;Propreté;force;1;0
+1629;Équipements & cuisine;force;1;0
+1635;Emplacement;force;1;0
+1635;Espace & taille;irritant;0;1
+1635;Literie & confort;force;1;0
+1635;Parking;irritant;0;1
+1635;Personnel & accueil;irritant;0;1
+1635;Propreté;force;1;0
+1639;Personnel & accueil;force;1;0
+1639;Propreté;irritant;0;1
+1640;Bruit & calme;irritant;0;1
+1640;Emplacement;force;1;0
+1640;Espace & taille;force;1;0
+1640;Parking;force;1;0
+1640;Personnel & accueil;force;1;0
+1640;Propreté;force;1;0
+1640;Salle de bain & eau;irritant;0;1
+1644;Accès & signalétique;irritant;0;1
+1644;Personnel & accueil;force;1;0
+1645;Emplacement;force;1;0
+1645;Propreté;force;1;0
+1645;Équipements & cuisine;irritant;0;1
+1645;État & décoration;irritant;0;1
+1647;Check-in & communication;irritant;0;1
+1647;Climatisation & chauffage;irritant;0;1
+1647;Emplacement;force;1;0
+1651;Emplacement;force;1;0
+1651;Personnel & accueil;force;1;0
+1651;Propreté;irritant;0;1
+1653;Emplacement;force;1;0
+1653;Personnel & accueil;force;1;0
+1653;Propreté;force;1;0
+1653;Salle de bain & eau;irritant;0;1
+1653;Équipements & cuisine;irritant;0;1
+1653;État & décoration;irritant;0;1
+1654;Literie & confort;irritant;0;1
+1654;Propreté;force;1;0
+1654;État & décoration;irritant;0;1
+1655;Personnel & accueil;force;1;0
+1655;Propreté;force;1;0
+1657;Bruit & calme;irritant;0;1
+1657;Emplacement;force;1;0
+1659;Emplacement;force;1;0
+1659;Literie & confort;force;1;0
+1659;Personnel & accueil;force;1;0
+1659;Propreté;force;1;0
+1661;Emplacement;force;1;0
+1661;Literie & confort;force;1;0
+1661;Personnel & accueil;force;1;0
+1661;Salle de bain & eau;irritant;0;1
+1663;Emplacement;force;1;0
+1663;Literie & confort;irritant;0;1
+1663;Propreté;force;1;0
+1663;Salle de bain & eau;irritant;0;1
+1663;État & décoration;force;1;0
+1664;Bruit & calme;irritant;0;1
+1664;Emplacement;force;1;0
+1664;Propreté;irritant;0;1
+1664;Salle de bain & eau;irritant;0;1
+1664;Équipements & cuisine;irritant;0;1
+1664;État & décoration;irritant;0;1
+1667;Propreté;force;1;0
+1669;Emplacement;force;1;0
+1669;Personnel & accueil;force;1;0
+1678;Emplacement;force;1;0
+1678;Personnel & accueil;force;1;0
+1678;Équipements & cuisine;irritant;0;1
+1681;Espace & taille;irritant;0;1
+1681;Literie & confort;irritant;0;1
+1681;Propreté;irritant;0;1
+1681;Salle de bain & eau;irritant;0;1
+1681;Équipements & cuisine;irritant;0;1
+1681;État & décoration;irritant;0;1
+1685;Bruit & calme;irritant;0;1
+1685;Climatisation & chauffage;force;1;0
+1685;Emplacement;force;1;0
+1685;Espace & taille;force;1;0
+1685;Équipements & cuisine;irritant;0;1
+1688;Rapport qualité/prix;irritant;0;1
+1688;Équipements & cuisine;irritant;0;1
+1689;Check-in & communication;irritant;0;1
+1689;Emplacement;irritant;0;1
+1689;Personnel & accueil;irritant;0;1
+1689;Équipements & cuisine;irritant;0;1
+1692;Bruit & calme;irritant;0;1
+1692;Emplacement;mixte;1;1
+1692;Personnel & accueil;force;1;0
+1692;Propreté;irritant;0;1
+1695;Personnel & accueil;force;1;0
+1695;Propreté;force;1;0
+1696;Personnel & accueil;force;1;0
+1696;Propreté;force;1;0
+1698;Propreté;force;1;0
+1701;Emplacement;force;1;0
+1701;Propreté;force;1;0
+1704;Literie & confort;force;1;0
+1704;Personnel & accueil;force;1;0
+1706;Bruit & calme;force;1;0
+1706;Emplacement;force;1;0
+1706;Literie & confort;force;1;0
+1706;Parking;force;1;0
+1706;Propreté;force;1;0
+1710;Emplacement;force;1;0
+1713;Bruit & calme;force;1;0
+1713;Literie & confort;force;1;0
+1713;Parking;force;1;0
+1713;Personnel & accueil;force;1;0
+1713;Propreté;force;1;0
+1713;Équipements & cuisine;irritant;0;1
+1714;Personnel & accueil;force;1;0
+1714;Propreté;force;1;0
+1721;Check-in & communication;force;1;0
+1721;Emplacement;force;1;0
+1721;Literie & confort;irritant;0;1
+1721;Personnel & accueil;force;1;0
+1721;Propreté;force;1;0
+1722;Personnel & accueil;force;1;0
+1724;Emplacement;force;1;0
+1725;Emplacement;force;1;0
+1725;Personnel & accueil;force;1;0
+1728;Bruit & calme;mixte;1;1
+1728;Emplacement;force;1;0
+1728;Parking;irritant;0;1
+1729;Espace & taille;irritant;0;1
+1729;Parking;irritant;0;1
+1732;Emplacement;force;1;0
+1732;Personnel & accueil;force;1;0
+1739;Bruit & calme;force;1;0
+1739;Climatisation & chauffage;irritant;0;1
+1740;Bruit & calme;force;1;0
+1740;Propreté;force;1;0
+1743;Emplacement;force;1;0
+1743;Propreté;force;1;0
+1743;Équipements & cuisine;force;1;0
+1744;Emplacement;force;1;0
+1744;Personnel & accueil;force;1;0
+1746;Climatisation & chauffage;irritant;0;1
+1746;Emplacement;force;1;0
+1746;Espace & taille;force;1;0
+1746;Équipements & cuisine;irritant;0;1
+1748;Salle de bain & eau;irritant;0;1
+1749;Bruit & calme;force;1;0
+1749;Emplacement;force;1;0
+1749;Parking;force;1;0
+1749;Personnel & accueil;force;1;0
+1751;Emplacement;irritant;0;1
+1756;Bruit & calme;force;1;0
+1756;Emplacement;force;1;0
+1756;Espace & taille;force;1;0
+1756;Literie & confort;force;1;0
+1756;Propreté;force;1;0
+1756;Salle de bain & eau;irritant;0;1
+1756;Équipements & cuisine;force;1;0
+1757;Emplacement;force;1;0
+1757;Propreté;mixte;1;1
+1757;Équipements & cuisine;irritant;0;1
+1758;Literie & confort;force;1;0
+1758;Personnel & accueil;force;1;0
+1758;Propreté;force;1;0
+1760;Emplacement;force;1;0
+1760;Espace & taille;irritant;0;1
+1760;Personnel & accueil;irritant;0;1
+1760;État & décoration;force;1;0
+1762;Climatisation & chauffage;irritant;0;1
+1762;Espace & taille;irritant;0;1
+1762;Propreté;irritant;0;1
+1762;Rapport qualité/prix;irritant;0;1
+1763;Climatisation & chauffage;irritant;0;1
+1763;Emplacement;force;1;0
+1763;Propreté;irritant;0;1
+1763;Équipements & cuisine;irritant;0;1
+1769;Climatisation & chauffage;irritant;0;1
+1769;Personnel & accueil;irritant;0;1
+1769;Propreté;irritant;0;1
+1769;Salle de bain & eau;irritant;0;1
+1769;Équipements & cuisine;irritant;0;1
+1769;État & décoration;irritant;0;1
+1771;Check-in & communication;irritant;0;1
+1771;Emplacement;force;1;0
+1771;Personnel & accueil;irritant;0;1
+1771;Propreté;irritant;0;1
+1772;Literie & confort;irritant;0;1
+1774;Salle de bain & eau;irritant;0;1
+1777;Climatisation & chauffage;irritant;0;1
+1777;Emplacement;force;1;0
+1777;Espace & taille;force;1;0
+1777;Personnel & accueil;force;1;0
+1778;Propreté;force;1;0
+1783;Emplacement;force;1;0
+1783;Propreté;irritant;0;1
+1784;Emplacement;force;1;0
+1784;Espace & taille;irritant;0;1
+1784;Propreté;irritant;0;1
+1788;Emplacement;force;1;0
+1788;Salle de bain & eau;irritant;0;1
+1788;Équipements & cuisine;irritant;0;1
+1789;Accès & signalétique;force;1;0
+1789;Bruit & calme;force;1;0
+1789;Check-in & communication;force;1;0
+1789;Parking;force;1;0
+1789;Personnel & accueil;force;1;0
+1790;Literie & confort;force;1;0
+1790;Parking;force;1;0
+1790;Personnel & accueil;force;1;0
+1793;Bruit & calme;force;1;0
+1793;Emplacement;force;1;0
+1793;Literie & confort;force;1;0
+1793;Personnel & accueil;force;1;0
+1793;Équipements & cuisine;force;1;0
+1795;Bruit & calme;force;1;0
+1795;Parking;force;1;0
+1795;Propreté;force;1;0
+1796;Personnel & accueil;force;1;0
+1797;Bruit & calme;force;1;0
+1797;Emplacement;force;1;0
+1797;Personnel & accueil;force;1;0
+1803;Accès & signalétique;irritant;0;1
+1803;Personnel & accueil;force;1;0
+1803;Propreté;mixte;1;1
+1803;Rapport qualité/prix;irritant;0;1
+1803;Équipements & cuisine;irritant;0;1
+1805;Personnel & accueil;irritant;0;1
+1806;Équipements & cuisine;irritant;0;1
+1808;Propreté;force;1;0
+1808;Salle de bain & eau;irritant;0;1
+1810;Emplacement;force;1;0
+1810;Espace & taille;irritant;0;1
+1810;Literie & confort;irritant;0;1
+1810;Propreté;force;1;0
+1810;Rapport qualité/prix;irritant;0;1
+1810;Salle de bain & eau;irritant;0;1
+1819;Literie & confort;irritant;0;1
+1820;Emplacement;force;1;0
+1820;Personnel & accueil;irritant;0;1
+1820;Équipements & cuisine;irritant;0;1
+1822;Personnel & accueil;force;1;0
+1823;Emplacement;force;1;0
+1823;Personnel & accueil;force;1;0
+1825;Bruit & calme;force;1;0
+1825;Check-in & communication;force;1;0
+1825;Personnel & accueil;force;1;0
+1825;Propreté;force;1;0
+1827;Bruit & calme;irritant;0;1
+1829;Literie & confort;force;1;0
+1829;Personnel & accueil;force;1;0
+1829;Propreté;force;1;0
+1834;Personnel & accueil;force;1;0
+1835;Emplacement;force;1;0
+1838;Espace & taille;force;1;0
+1838;Personnel & accueil;force;1;0
+1839;Literie & confort;force;1;0
+1840;Bruit & calme;force;1;0
+1840;Check-in & communication;force;1;0
+1840;Literie & confort;force;1;0
+1840;Personnel & accueil;force;1;0
+1840;Propreté;force;1;0
+1840;Équipements & cuisine;force;1;0
+1842;Climatisation & chauffage;irritant;0;1
+1842;Literie & confort;irritant;0;1
+1842;Propreté;irritant;0;1
+1843;Emplacement;force;1;0
+1843;Personnel & accueil;force;1;0
+1843;Équipements & cuisine;irritant;0;1
+1843;État & décoration;irritant;0;1
+1844;Literie & confort;irritant;0;1
+1844;Personnel & accueil;force;1;0
+1844;Équipements & cuisine;irritant;0;1
+1847;Emplacement;force;1;0
+1847;Literie & confort;force;1;0
+1847;Personnel & accueil;force;1;0
+1847;Équipements & cuisine;force;1;0
+1848;Accès & signalétique;irritant;0;1
+1848;Bruit & calme;force;1;0
+1848;Climatisation & chauffage;force;1;0
+1848;Espace & taille;irritant;0;1
+1848;Équipements & cuisine;mixte;1;1
+1850;Bruit & calme;force;1;0
+1850;Climatisation & chauffage;irritant;0;1
+1850;Emplacement;force;1;0
+1850;Propreté;irritant;0;1
+1851;Emplacement;force;1;0
+1851;Personnel & accueil;force;1;0
+1851;Rapport qualité/prix;irritant;0;1
+1853;Emplacement;force;1;0
+1853;Personnel & accueil;irritant;0;1
+1855;Propreté;irritant;0;1
+1855;Salle de bain & eau;irritant;0;1
+1855;Équipements & cuisine;irritant;0;1
+1858;Emplacement;force;1;0
+1858;Literie & confort;force;1;0
+1858;Personnel & accueil;force;1;0
+1858;Propreté;force;1;0
+1858;Équipements & cuisine;force;1;0
+1859;Bruit & calme;irritant;0;1
+1859;Propreté;force;1;0
+1862;Literie & confort;irritant;0;1
+1862;Personnel & accueil;irritant;0;1
+1864;Personnel & accueil;force;1;0
+1868;Espace & taille;force;1;0
+1868;Personnel & accueil;force;1;0
+1868;Propreté;force;1;0
+1871;Bruit & calme;irritant;0;1
+1871;Check-in & communication;irritant;0;1
+1871;Emplacement;force;1;0
+1871;Espace & taille;force;1;0
+1871;Personnel & accueil;force;1;0
+1871;Propreté;irritant;0;1
+1871;Équipements & cuisine;irritant;0;1
+1872;Climatisation & chauffage;force;1;0
+1872;Emplacement;force;1;0
+1872;Espace & taille;force;1;0
+1872;Personnel & accueil;force;1;0
+1874;Bruit & calme;irritant;0;1
+1874;Check-in & communication;irritant;0;1
+1874;Personnel & accueil;force;1;0
+1878;Bruit & calme;force;1;0
+1878;Emplacement;force;1;0
+1878;Espace & taille;force;1;0
+1878;Personnel & accueil;force;1;0
+1878;Propreté;force;1;0
+1878;Équipements & cuisine;force;1;0
+1882;Climatisation & chauffage;force;1;0
+1882;Wi-Fi & internet;force;1;0
+1887;Bruit & calme;irritant;0;1
+1887;Emplacement;irritant;0;1
+1887;Espace & taille;force;1;0
+1887;Literie & confort;force;1;0
+1889;Bruit & calme;mixte;1;1
+1889;Emplacement;force;1;0
+1889;Espace & taille;force;1;0
+1889;Literie & confort;force;1;0
+1889;Personnel & accueil;irritant;0;1
+1889;Propreté;force;1;0
+1889;Salle de bain & eau;mixte;1;1
+1889;Équipements & cuisine;mixte;1;1
+1890;Check-in & communication;force;1;0
+1890;Emplacement;force;1;0
+1890;Espace & taille;irritant;0;1
+1890;Literie & confort;irritant;0;1
+1890;Personnel & accueil;force;1;0
+1890;Salle de bain & eau;irritant;0;1
+1890;Équipements & cuisine;mixte;1;1
+1890;État & décoration;irritant;0;1
+1893;Emplacement;force;1;0
+1893;Espace & taille;irritant;0;1
+1893;Salle de bain & eau;irritant;0;1
+1898;Propreté;force;1;0
+1899;Personnel & accueil;force;1;0
+1903;Emplacement;force;1;0
+1904;Propreté;force;1;0
+1907;Personnel & accueil;force;1;0
+1910;Emplacement;force;1;0
+1910;Literie & confort;force;1;0
+1910;Personnel & accueil;force;1;0
+1911;Emplacement;force;1;0
+1911;Propreté;force;1;0
+1913;Emplacement;force;1;0
+1913;Literie & confort;force;1;0
+1913;Personnel & accueil;force;1;0
+1913;Propreté;force;1;0
+1914;Bruit & calme;irritant;0;1
+1914;Check-in & communication;irritant;0;1
+1914;Climatisation & chauffage;irritant;0;1
+1914;Emplacement;irritant;0;1
+1914;Literie & confort;mixte;1;1
+1914;Personnel & accueil;irritant;0;1
+1914;Rapport qualité/prix;irritant;0;1
+1914;Salle de bain & eau;irritant;0;1
+1914;Équipements & cuisine;irritant;0;1
+1914;État & décoration;irritant;0;1
+1915;Espace & taille;force;1;0
+1915;Literie & confort;force;1;0
+1915;Salle de bain & eau;irritant;0;1
+1916;Espace & taille;force;1;0
+1916;Personnel & accueil;force;1;0
+1917;Emplacement;force;1;0
+1917;Propreté;force;1;0
+1917;Équipements & cuisine;irritant;0;1
+1919;Emplacement;force;1;0
+1920;Bruit & calme;irritant;0;1
+1920;Check-in & communication;irritant;0;1
+1920;Espace & taille;irritant;0;1
+1920;Literie & confort;irritant;0;1
+1920;Rapport qualité/prix;irritant;0;1
+1920;Salle de bain & eau;irritant;0;1
+1920;Équipements & cuisine;irritant;0;1
+1920;État & décoration;irritant;0;1
+1923;Personnel & accueil;force;1;0
+1923;Propreté;irritant;0;1
+1923;Salle de bain & eau;irritant;0;1
+1923;Équipements & cuisine;irritant;0;1
+1924;Emplacement;force;1;0
+1924;Espace & taille;force;1;0
+1924;Propreté;force;1;0
+1924;Équipements & cuisine;force;1;0
+1925;Bruit & calme;irritant;0;1
+1925;Personnel & accueil;force;1;0
+1925;Propreté;force;1;0
+1926;Espace & taille;irritant;0;1
+1928;Check-in & communication;irritant;0;1
+1928;Personnel & accueil;irritant;0;1
+1929;Check-in & communication;force;1;0
+1932;Équipements & cuisine;force;1;0
+1933;Emplacement;force;1;0
+1933;Literie & confort;irritant;0;1
+1934;Emplacement;force;1;0
+1934;Parking;irritant;0;1
+1934;Personnel & accueil;force;1;0
+1934;Équipements & cuisine;irritant;0;1
+1938;Personnel & accueil;mixte;1;1
+1942;Emplacement;force;1;0
+1943;Espace & taille;force;1;0
+1943;Literie & confort;irritant;0;1
+1943;Personnel & accueil;force;1;0
+1943;Propreté;force;1;0
+1943;Salle de bain & eau;irritant;0;1
+1945;État & décoration;force;1;0
+1946;Check-in & communication;irritant;0;1
+1950;Check-in & communication;irritant;0;1
+1950;Climatisation & chauffage;irritant;0;1
+1950;Personnel & accueil;irritant;0;1
+1950;Salle de bain & eau;mixte;1;1
+1953;Personnel & accueil;force;1;0
+1954;Accès & signalétique;irritant;0;1
+1954;Bruit & calme;force;1;0
+1954;Climatisation & chauffage;mixte;1;1
+1954;Emplacement;force;1;0
+1954;Wi-Fi & internet;irritant;0;1
+1954;Équipements & cuisine;irritant;0;1
+1956;Espace & taille;irritant;0;1
+1956;Literie & confort;force;1;0
+1956;Salle de bain & eau;irritant;0;1
+1956;Équipements & cuisine;irritant;0;1
+1957;Emplacement;force;1;0
+1957;Propreté;irritant;0;1
+1959;Salle de bain & eau;irritant;0;1
+1960;Espace & taille;force;1;0
+1960;Literie & confort;force;1;0
+1960;Équipements & cuisine;irritant;0;1
+1965;Literie & confort;force;1;0
+1965;Personnel & accueil;irritant;0;1
+1965;Propreté;force;1;0
+1965;État & décoration;force;1;0
+1968;Emplacement;force;1;0
+1968;Literie & confort;force;1;0
+1969;Emplacement;force;1;0
+1969;Propreté;force;1;0
+1969;Équipements & cuisine;force;1;0
+1970;Emplacement;force;1;0
+1970;Personnel & accueil;force;1;0
+1972;Emplacement;force;1;0
+1972;Personnel & accueil;force;1;0
+1972;Propreté;force;1;0
+1973;Personnel & accueil;force;1;0
+1974;Espace & taille;force;1;0
+1975;Emplacement;force;1;0
+1975;Espace & taille;irritant;0;1
+1975;Literie & confort;irritant;0;1
+1975;Personnel & accueil;force;1;0
+1975;Propreté;force;1;0
+1975;Salle de bain & eau;mixte;1;1
+1975;Équipements & cuisine;irritant;0;1
+1978;Check-in & communication;force;1;0
+1978;Espace & taille;force;1;0
+1978;Personnel & accueil;force;1;0
+1980;Emplacement;force;1;0
+1980;Personnel & accueil;force;1;0
+1980;Rapport qualité/prix;force;1;0
+1981;Personnel & accueil;force;1;0
+1982;Emplacement;force;1;0
+1982;Espace & taille;force;1;0
+1982;Équipements & cuisine;irritant;0;1
+1987;Personnel & accueil;force;1;0
+1987;Propreté;force;1;0
+1989;Bruit & calme;irritant;0;1
+1989;Espace & taille;force;1;0
+1989;Personnel & accueil;force;1;0
+1989;Propreté;force;1;0
+1989;Équipements & cuisine;irritant;0;1
+1995;Espace & taille;mixte;1;1
+1995;Literie & confort;force;1;0
+1995;Salle de bain & eau;irritant;0;1
+1995;Équipements & cuisine;force;1;0
+1996;Bruit & calme;irritant;0;1
+1996;Emplacement;mixte;1;1
+1996;Literie & confort;force;1;0
+1996;Salle de bain & eau;irritant;0;1
+1996;Équipements & cuisine;force;1;0
+1997;Personnel & accueil;force;1;0
+1997;Équipements & cuisine;irritant;0;1
+1998;Accès & signalétique;irritant;0;1
+1998;Emplacement;force;1;0
+1998;Équipements & cuisine;irritant;0;1
+2000;Bruit & calme;irritant;0;1
+2000;Emplacement;force;1;0
+2000;Équipements & cuisine;irritant;0;1
+2001;Bruit & calme;irritant;0;1
+2001;Emplacement;irritant;0;1
+2006;Bruit & calme;irritant;0;1
+2006;Emplacement;force;1;0
+2006;Personnel & accueil;force;1;0
+2007;Emplacement;force;1;0
+2009;Emplacement;force;1;0
+2009;Salle de bain & eau;force;1;0
+2009;Wi-Fi & internet;force;1;0
+2009;État & décoration;force;1;0
+2011;Personnel & accueil;force;1;0
+2011;Propreté;force;1;0
+2012;Literie & confort;force;1;0
+2012;Personnel & accueil;force;1;0
+2014;Check-in & communication;force;1;0
+2014;Emplacement;force;1;0
+2014;Personnel & accueil;force;1;0
+2014;Propreté;force;1;0
+2015;Personnel & accueil;force;1;0
+2018;Emplacement;irritant;0;1
+2018;Propreté;force;1;0
+2021;Bruit & calme;force;1;0
+2021;Emplacement;force;1;0
+2021;Propreté;force;1;0
+2023;Bruit & calme;force;1;0
+2023;Emplacement;force;1;0
+2023;Équipements & cuisine;force;1;0
+2024;Bruit & calme;irritant;0;1
+2024;Emplacement;force;1;0
+2024;Literie & confort;force;1;0
+2027;Propreté;force;1;0
+2030;Emplacement;force;1;0
+2030;Personnel & accueil;force;1;0
+2030;Propreté;force;1;0
+2033;Emplacement;force;1;0
+2033;Personnel & accueil;force;1;0
+2034;Propreté;force;1;0
+2035;Literie & confort;force;1;0
+2035;Personnel & accueil;force;1;0
+2035;Propreté;force;1;0
+2036;Literie & confort;irritant;0;1
+2038;Emplacement;force;1;0
+2038;Personnel & accueil;force;1;0
+2040;Emplacement;force;1;0
+2040;Propreté;force;1;0
+2041;Climatisation & chauffage;force;1;0
+2041;Emplacement;force;1;0
+2041;Literie & confort;force;1;0
+2041;Propreté;force;1;0
+2044;Bruit & calme;irritant;0;1
+2044;Emplacement;force;1;0
+2044;Propreté;force;1;0
+2044;Équipements & cuisine;irritant;0;1
+2045;Literie & confort;irritant;0;1
+2046;Emplacement;force;1;0
+2046;Literie & confort;force;1;0
+2046;Personnel & accueil;force;1;0
+2046;Propreté;force;1;0
+2047;Emplacement;force;1;0
+2047;Literie & confort;force;1;0
+2047;Propreté;force;1;0
+2051;Emplacement;force;1;0
+2051;Rapport qualité/prix;irritant;0;1
+2055;Emplacement;force;1;0
+2055;Parking;irritant;0;1
+2055;Propreté;irritant;0;1
+2055;Salle de bain & eau;irritant;0;1
+2055;Équipements & cuisine;irritant;0;1
+2057;Personnel & accueil;force;1;0
+2057;Salle de bain & eau;irritant;0;1
+2057;Équipements & cuisine;irritant;0;1
+2057;État & décoration;irritant;0;1
+2060;Bruit & calme;irritant;0;1
+2060;Personnel & accueil;force;1;0
+2060;Propreté;force;1;0
+2063;Emplacement;mixte;1;1
+2063;Personnel & accueil;force;1;0
+2063;Propreté;force;1;0
+2064;Literie & confort;force;1;0
+2064;Propreté;irritant;0;1
+2064;Salle de bain & eau;mixte;1;1
+2064;État & décoration;mixte;1;1
+2076;Salle de bain & eau;irritant;0;1
+2077;Emplacement;irritant;0;1
+2078;Emplacement;force;1;0
+2078;Personnel & accueil;force;1;0
+2079;Propreté;force;1;0
+2082;Literie & confort;force;1;0
+2082;Propreté;force;1;0
+2082;État & décoration;force;1;0
+2083;Personnel & accueil;force;1;0
+2088;Bruit & calme;irritant;0;1
+2088;Climatisation & chauffage;irritant;0;1
+2088;Emplacement;force;1;0
+2088;Espace & taille;force;1;0
+2088;Salle de bain & eau;irritant;0;1
+2088;Équipements & cuisine;force;1;0
+2088;État & décoration;mixte;1;1
+2097;Literie & confort;force;1;0
+2099;Espace & taille;force;1;0
+2099;Personnel & accueil;force;1;0
+2099;Propreté;force;1;0
+2108;Bruit & calme;force;1;0
+2108;Emplacement;force;1;0
+2108;État & décoration;force;1;0
+2113;Accès & signalétique;irritant;0;1
+2113;Bruit & calme;force;1;0
+2113;Check-in & communication;irritant;0;1
+2113;Emplacement;force;1;0
+2113;Espace & taille;force;1;0
+2113;Literie & confort;force;1;0
+2113;Personnel & accueil;irritant;0;1
+2113;Propreté;force;1;0
+2113;Équipements & cuisine;irritant;0;1
+2113;État & décoration;irritant;0;1
+2114;Bruit & calme;force;1;0
+2114;Literie & confort;force;1;0
+2114;Propreté;force;1;0
+2114;Équipements & cuisine;force;1;0
+2118;Espace & taille;force;1;0
+2118;Propreté;irritant;0;1
+2119;Propreté;irritant;0;1
+2119;Équipements & cuisine;force;1;0
+2120;Emplacement;force;1;0
+2120;Literie & confort;force;1;0
+2120;Propreté;mixte;1;1
+2120;Salle de bain & eau;irritant;0;1
+2120;Équipements & cuisine;mixte;1;1
+2121;Bruit & calme;irritant;0;1
+2121;Climatisation & chauffage;irritant;0;1
+2121;Emplacement;force;1;0
+2122;Accès & signalétique;irritant;0;1
+2122;Emplacement;force;1;0
+2122;Propreté;force;1;0
+2122;Équipements & cuisine;irritant;0;1
+2124;Bruit & calme;irritant;0;1
+2124;Personnel & accueil;force;1;0
+2125;Bruit & calme;irritant;0;1
+2125;Climatisation & chauffage;irritant;0;1
+2125;Emplacement;force;1;0
+2125;Espace & taille;irritant;0;1
+2126;Espace & taille;force;1;0
+2126;Propreté;irritant;0;1
+2126;Salle de bain & eau;irritant;0;1
+2129;Emplacement;force;1;0
+2129;Espace & taille;force;1;0
+2129;Personnel & accueil;force;1;0
+2131;Check-in & communication;force;1;0
+2131;Parking;force;1;0
+2131;Personnel & accueil;force;1;0
+2132;Emplacement;force;1;0
+2132;Espace & taille;force;1;0
+2132;Literie & confort;force;1;0
+2132;Parking;force;1;0
+2132;Personnel & accueil;force;1;0
+2132;Propreté;force;1;0
+2132;État & décoration;force;1;0
+2133;Emplacement;force;1;0
+2133;Espace & taille;force;1;0
+2136;Bruit & calme;force;1;0
+2136;Personnel & accueil;force;1;0
+2140;Propreté;irritant;0;1
+2141;Climatisation & chauffage;irritant;0;1
+2141;Salle de bain & eau;irritant;0;1
+2143;Bruit & calme;force;1;0
+2143;Check-in & communication;force;1;0
+2143;Emplacement;force;1;0
+2146;Emplacement;irritant;0;1
+2146;Espace & taille;force;1;0
+2146;Personnel & accueil;force;1;0
+2146;Propreté;force;1;0
+2148;Bruit & calme;force;1;0
+2148;Salle de bain & eau;irritant;0;1
+2148;État & décoration;irritant;0;1
+2149;Emplacement;force;1;0
+2149;Espace & taille;irritant;0;1
+2149;Salle de bain & eau;irritant;0;1
+2149;Équipements & cuisine;irritant;0;1
+2150;Check-in & communication;force;1;0
+2151;Espace & taille;force;1;0
+2151;Parking;force;1;0
+2151;Personnel & accueil;force;1;0
+2151;Salle de bain & eau;irritant;0;1
+2152;Espace & taille;force;1;0
+2152;Personnel & accueil;force;1;0
+2152;Propreté;force;1;0
+2152;État & décoration;force;1;0
+2156;Emplacement;force;1;0
+2156;Personnel & accueil;force;1;0
+2156;Propreté;force;1;0
+2156;Équipements & cuisine;force;1;0
+2157;Bruit & calme;force;1;0
+2163;Check-in & communication;irritant;0;1
+2163;Emplacement;irritant;0;1
+2166;Personnel & accueil;force;1;0
+2176;Propreté;force;1;0
+2177;Check-in & communication;force;1;0
+2177;Climatisation & chauffage;force;1;0
+2177;Emplacement;force;1;0
+2177;Personnel & accueil;force;1;0
+2177;Équipements & cuisine;force;1;0
+2177;État & décoration;force;1;0
+2178;Bruit & calme;force;1;0
+2178;Parking;force;1;0
+2180;Climatisation & chauffage;irritant;0;1
+2180;Emplacement;force;1;0
+2180;Salle de bain & eau;irritant;0;1
+2180;Équipements & cuisine;irritant;0;1
+2182;Emplacement;force;1;0
+2182;Parking;force;1;0
+2182;Rapport qualité/prix;force;1;0
+2182;État & décoration;force;1;0
+2183;Bruit & calme;force;1;0
+2183;Check-in & communication;irritant;0;1
+2183;Climatisation & chauffage;force;1;0
+2183;Emplacement;force;1;0
+2183;Parking;force;1;0
+2184;Emplacement;force;1;0
+2184;Literie & confort;force;1;0
+2184;Propreté;force;1;0
+2184;État & décoration;force;1;0
+2185;Emplacement;force;1;0
+2185;Espace & taille;force;1;0
+2185;Personnel & accueil;force;1;0
+2185;Propreté;force;1;0
+2187;Bruit & calme;force;1;0
+2187;Emplacement;force;1;0
+2187;Literie & confort;force;1;0
+2187;Propreté;force;1;0
+2187;Salle de bain & eau;force;1;0
+2187;Équipements & cuisine;force;1;0
+2190;Emplacement;irritant;0;1
+2190;Propreté;force;1;0

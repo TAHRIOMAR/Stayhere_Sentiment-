@@ -1,0 +1,24 @@
+relationship fait_avis_id_residence_dim_residence_id_residence
+	fromColumn: fait_avis.id_residence
+	toColumn: dim_residence.id_residence
+
+relationship fait_avis_date_avis_dim_date_date
+	fromColumn: fait_avis.date_avis
+	toColumn: dim_date.date
+
+relationship fait_aspects_id_avis_fait_avis_id_avis
+	fromColumn: fait_aspects.id_avis
+	toColumn: fait_avis.id_avis
+
+relationship fait_aspects_theme_dim_theme_theme
+	fromColumn: fait_aspects.theme
+	toColumn: dim_theme.theme
+
+relationship fait_verbatims_id_residence_dim_residence_id_residence
+	fromColumn: fait_verbatims.id_residence
+	toColumn: dim_residence.id_residence
+
+relationship fait_verbatims_theme_dim_theme_theme
+	fromColumn: fait_verbatims.theme
+	toColumn: dim_theme.theme
+

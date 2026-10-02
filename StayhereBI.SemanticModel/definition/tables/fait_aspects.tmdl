@@ -1,0 +1,46 @@
+/// Un thème cité dans un avis par ligne. mixte = cité en force et en irritant dans le même avis (compte des deux côtés).
+table fait_aspects
+	lineageTag: 95933d9d-d60d-4c36-ab69-f9f4e1e0435c
+
+	column id_avis
+		dataType: int64
+		isHidden
+		lineageTag: 23044405-d933-4f27-ade3-b293547a5876
+		summarizeBy: none
+		sourceColumn: id_avis
+
+	column theme
+		dataType: string
+		isHidden
+		lineageTag: 0648f3b2-711d-4605-b372-e4a092bc49b2
+		sourceColumn: theme
+
+	column polarite
+		dataType: string
+		lineageTag: 1aad8ac1-52fb-4e8b-90c4-eb4fc9d73134
+		sourceColumn: polarite
+
+	column est_force
+		dataType: int64
+		isHidden
+		lineageTag: ccd1848a-78f4-4f79-9fac-e9922ca64598
+		summarizeBy: none
+		sourceColumn: est_force
+
+	column est_irritant
+		dataType: int64
+		isHidden
+		lineageTag: 4806d7ac-d6e6-4837-a6d1-049658cec9b4
+		summarizeBy: none
+		sourceColumn: est_irritant
+
+	partition fait_aspects = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "fait_aspects.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id_avis", Int64.Type}, {"theme", type text}, {"polarite", type text}, {"est_force", Int64.Type}, {"est_irritant", Int64.Type}}, "fr-FR")
+				in
+				    Types
+

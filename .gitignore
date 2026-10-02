@@ -1,0 +1,11 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Réglages locaux de l'éditeur et de Claude Code
+.vscode/
+.claude/

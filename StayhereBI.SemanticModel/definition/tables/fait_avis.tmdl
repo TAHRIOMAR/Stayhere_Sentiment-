@@ -1,0 +1,163 @@
+/// Un avis Booking par ligne.
+table fait_avis
+	lineageTag: d7952d5d-7575-442a-91c1-8f953458e456
+
+	column id_avis
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: ff7280dc-7d91-405a-9dd5-e9ffe56ed900
+		summarizeBy: none
+		sourceColumn: id_avis
+
+	column id_residence
+		dataType: string
+		isHidden
+		lineageTag: e7442ed6-2a05-498c-ae31-fde1e931113d
+		sourceColumn: id_residence
+
+	column date_avis
+		dataType: dateTime
+		isHidden
+		formatString: dd/MM/yyyy
+		lineageTag: 69bf131d-3061-4655-93e7-335d5ff30c50
+		sourceColumn: date_avis
+
+	column date_arrivee
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: a75f805a-4749-4318-b9ad-ac10b4bdff89
+		sourceColumn: date_arrivee
+
+	column nuits
+		dataType: int64
+		lineageTag: df6a9645-777c-4a5c-841a-e0458a7115dc
+		summarizeBy: none
+		sourceColumn: nuits
+
+	column note
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1f8eb587-209a-45c6-b884-ea0419833a54
+		summarizeBy: none
+		sourceColumn: note
+
+	column categorie_note
+		dataType: string
+		lineageTag: b61bc869-6b09-4b5a-8432-b67e252d1b68
+		sourceColumn: categorie_note
+
+	column pays
+		dataType: string
+		lineageTag: 0d47acc9-7ce6-4600-a64d-83257250d543
+		dataCategory: Country
+		sourceColumn: pays
+
+	column type_voyageur
+		dataType: string
+		lineageTag: 68a46d84-30d6-4b2a-b66f-1b1f2553e673
+		sourceColumn: type_voyageur
+
+	column chambre
+		dataType: string
+		lineageTag: 6bd3dc29-a375-4c15-8af3-396b237f6b57
+		sourceColumn: chambre
+
+	column langue_avis
+		dataType: string
+		lineageTag: 0cfd8894-2a14-49b4-a6ef-291ba6fa41d6
+		sourceColumn: langue_avis
+
+	column a_du_texte
+		dataType: int64
+		isHidden
+		lineageTag: f987b936-3f88-4390-be08-2d6530c75a14
+		summarizeBy: none
+		sourceColumn: a_du_texte
+
+	column nb_mots
+		dataType: int64
+		lineageTag: 13c6dfd4-7c0f-45f2-996d-a25e24d4af90
+		summarizeBy: none
+		sourceColumn: nb_mots
+
+	column reponse_etablissement
+		dataType: int64
+		isHidden
+		lineageTag: 578b9cba-bdae-4c4d-aea8-e4c0c2dd0f6f
+		summarizeBy: none
+		sourceColumn: reponse_etablissement
+
+	column sentiment
+		dataType: string
+		lineageTag: 35e840dd-a11b-4d9b-aab8-20bc61367cda
+		sourceColumn: sentiment
+
+	column confiance
+		dataType: double
+		isHidden
+		lineageTag: a6115538-bf8e-4c6c-b679-f08754490a35
+		summarizeBy: none
+		sourceColumn: confiance
+
+	/// De -1 (très négatif) à +1 (très positif) : p_positif - p_negatif.
+	column score_sentiment
+		dataType: double
+		formatString: 0.00
+		lineageTag: 6c3bd251-1070-4937-83af-09b50aacf0df
+		summarizeBy: none
+		sourceColumn: score_sentiment
+
+	column p_positif
+		dataType: double
+		isHidden
+		lineageTag: 1c14c4fd-3729-4b88-9b7f-0ef36db73e0a
+		summarizeBy: none
+		sourceColumn: p_positif
+
+	column p_neutre
+		dataType: double
+		isHidden
+		lineageTag: bfe8c8a9-0299-4e90-b31e-f7979baba984
+		summarizeBy: none
+		sourceColumn: p_neutre
+
+	column p_negatif
+		dataType: double
+		isHidden
+		lineageTag: 86b5b5f3-526b-4bfe-b924-d036b0a25b6c
+		summarizeBy: none
+		sourceColumn: p_negatif
+
+	column concordance_note_texte
+		dataType: string
+		lineageTag: fc5c0863-aca6-4c74-af22-4ce27390294f
+		sourceColumn: concordance_note_texte
+
+	column titre
+		dataType: string
+		lineageTag: 262f3ab3-df1c-44c1-8efb-2b3030ca116e
+		sourceColumn: titre
+
+	/// Champ Booking « a aimé ».
+	column positif
+		dataType: string
+		lineageTag: 0154fca3-845d-4267-ba6c-43158168ef80
+		sourceColumn: positif
+
+	/// Champ Booking « n'a pas aimé ».
+	column negatif
+		dataType: string
+		lineageTag: 58766c1f-9841-4c0c-b2ba-29462a1b67b7
+		sourceColumn: negatif
+
+	partition fait_avis = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "fait_avis.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id_avis", Int64.Type}, {"id_residence", type text}, {"date_avis", type date}, {"date_arrivee", type date}, {"nuits", Int64.Type}, {"note", type number}, {"categorie_note", type text}, {"pays", type text}, {"type_voyageur", type text}, {"chambre", type text}, {"langue_avis", type text}, {"a_du_texte", Int64.Type}, {"nb_mots", Int64.Type}, {"reponse_etablissement", Int64.Type}, {"sentiment", type text}, {"confiance", type number}, {"score_sentiment", type number}, {"p_positif", type number}, {"p_neutre", type number}, {"p_negatif", type number}, {"concordance_note_texte", type text}, {"titre", type text}, {"positif", type text}, {"negatif", type text}}, "fr-FR")
+				in
+				    Types
+

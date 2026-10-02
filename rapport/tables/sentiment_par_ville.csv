@@ -1,0 +1,4 @@
+﻿ville,avis_texte,pct_positif,pct_neutre,pct_negatif,score_moyen
+Casablanca,567,69.14,7.05,23.81,0.38
+Rabat,535,62.43,7.48,30.09,0.27
+Agadir,60,63.33,3.33,33.33,0.28

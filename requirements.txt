@@ -1,0 +1,13 @@
+playwright>=1.45                  # puis : python -m playwright install chromium
+pandas>=2.1
+langdetect>=1.0.9
+tqdm>=4.66
+# analyse et graphiques
+matplotlib>=3.8
+scipy>=1.11                       # tests statistiques (écarts entre résidences)
+# modèle de sentiment multilingue (XLM-RoBERTa)
+transformers>=4.40
+torch>=2.2
+sentencepiece>=0.2
+protobuf>=4.25
+truststore>=0.9                   # certificats système (antivirus / proxy HTTPS)

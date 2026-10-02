@@ -1,0 +1,49 @@
+/// Exemples de propositions négatives (5 max par thème et résidence, notes les plus basses d'abord).
+table fait_verbatims
+	lineageTag: d34f6e6f-a898-4a28-a963-263cdba9ec32
+
+	column theme
+		dataType: string
+		isHidden
+		lineageTag: bfacc7e4-cdc9-4347-b8f6-369ebae3b462
+		sourceColumn: theme
+
+	column id_residence
+		dataType: string
+		isHidden
+		lineageTag: bb0bf845-f4fe-46f4-a317-8ceef58f5f6b
+		sourceColumn: id_residence
+
+	column note
+		dataType: double
+		formatString: 0.0
+		lineageTag: e2caa1ab-b103-49d3-8f70-e83cf43aff61
+		summarizeBy: none
+		sourceColumn: note
+
+	column date_avis
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 53728dad-6e19-4154-95df-c4a6a53c7ea8
+		sourceColumn: date_avis
+
+	column langue
+		dataType: string
+		lineageTag: 0e9210c3-1067-41b2-9dc3-4d15849161fc
+		sourceColumn: langue
+
+	column verbatim
+		dataType: string
+		lineageTag: 20f17224-affd-4282-8491-f2d595405226
+		sourceColumn: verbatim
+
+	partition fait_verbatims = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "fait_verbatims.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"theme", type text}, {"id_residence", type text}, {"note", type number}, {"date_avis", type date}, {"langue", type text}, {"verbatim", type text}}, "fr-FR")
+				in
+				    Types
+

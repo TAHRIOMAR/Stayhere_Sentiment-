@@ -1,0 +1,179 @@
+/// Table de rangement des mesures.
+table _Mesures
+	lineageTag: 766e74bc-efb4-46fa-b5b4-c1f8630aacf5
+
+	/// Nombre d'avis Booking.
+	measure Avis = COUNTROWS ( fait_avis )
+		formatString: #,0
+		displayFolder: 1. Satisfaction
+		lineageTag: 83b6559c-f3fc-4082-a385-c69d4030b5cd
+
+	/// Note Booking moyenne (sur 10).
+	measure 'Note moyenne' = AVERAGE ( fait_avis[note] )
+		formatString: 0.00
+		displayFolder: 1. Satisfaction
+		lineageTag: 3eba8c9b-afcd-42d2-bce1-9a3ca0a9b2d1
+
+	measure 'Avis notés' = CALCULATE ( [Avis], fait_avis[categorie_note] <> "inconnue" )
+		formatString: #,0
+		isHidden
+		displayFolder: 1. Satisfaction
+		lineageTag: 6d499ecc-a5bf-472a-9f17-8de8debe8899
+
+	/// Part des avis notés 8 ou plus.
+	measure '% satisfaits' = DIVIDE ( CALCULATE ( [Avis], fait_avis[categorie_note] = "satisfait" ), [Avis notés] )
+		formatString: 0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: a770e26c-a6b1-473f-a605-4c8faf3b070b
+
+	/// Part des avis notés de 6 à 7,9.
+	measure '% mitigés' = DIVIDE ( CALCULATE ( [Avis], fait_avis[categorie_note] = "mitigé" ), [Avis notés] )
+		formatString: 0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: f58ea63e-56d8-4252-a5a5-4367c0cd89b3
+
+	/// Part des avis notés moins de 6.
+	measure '% insatisfaits' = DIVIDE ( CALCULATE ( [Avis], fait_avis[categorie_note] = "insatisfait" ), [Avis notés] )
+		formatString: 0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: f6976db9-80f8-4377-b96b-bd5da7c58039
+
+	/// % satisfaits − % insatisfaits.
+	measure 'Indice net' = [% satisfaits] - [% insatisfaits]
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: 30153370-1e35-4424-a9c9-2b4cab99fa10
+
+	measure '% avec texte' = DIVIDE ( [Avis avec texte], [Avis] )
+		formatString: 0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: edd83e34-8db5-43c5-9df8-2d1215b2c29c
+
+	/// Part des avis auxquels l'établissement a répondu.
+	measure '% réponse établissement' = DIVIDE ( SUM ( fait_avis[reponse_etablissement] ), [Avis] )
+		formatString: 0.0 %
+		displayFolder: 1. Satisfaction
+		lineageTag: e2555ef3-0bfa-4812-8a3a-6d27c4052b7d
+
+	measure 'Note moyenne trimestre précédent' = CALCULATE ( [Note moyenne], DATEADD ( dim_date[date], -1, QUARTER ) )
+		formatString: 0.00
+		displayFolder: 2. Évolution
+		lineageTag: 01c332e0-dc96-4488-b6af-b53471ff63a9
+
+	measure 'Écart note vs trimestre précédent' =
+			VAR precedent = [Note moyenne trimestre précédent]
+			RETURN IF ( NOT ISBLANK ( precedent ) && NOT ISBLANK ( [Note moyenne] ), [Note moyenne] - precedent )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 2. Évolution
+		lineageTag: 20278c9f-cdb5-4e05-8d66-354f0d0a3090
+
+	/// Avis comportant un texte (base des mesures de sentiment et de thèmes).
+	measure 'Avis avec texte' = SUM ( fait_avis[a_du_texte] )
+		formatString: #,0
+		displayFolder: 3. Sentiment
+		lineageTag: 3a9eb71c-e2ba-44f1-a460-0250431b9fdd
+
+	measure '% sentiment positif' = DIVIDE ( CALCULATE ( [Avis], fait_avis[sentiment] = "positif" ), [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 3. Sentiment
+		lineageTag: 499bd91d-d359-48c0-8e5e-97f7229b0d5b
+
+	measure '% sentiment neutre' = DIVIDE ( CALCULATE ( [Avis], fait_avis[sentiment] = "neutre" ), [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 3. Sentiment
+		lineageTag: 668c1948-975b-4277-9238-b78e992bc9b4
+
+	measure '% sentiment négatif' = DIVIDE ( CALCULATE ( [Avis], fait_avis[sentiment] = "négatif" ), [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 3. Sentiment
+		lineageTag: a8de03aa-d487-491b-a721-fe03fa62d440
+
+	/// De −1 (très négatif) à +1 (très positif).
+	measure 'Score de sentiment moyen' = AVERAGE ( fait_avis[score_sentiment] )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 3. Sentiment
+		lineageTag: 10b6f9fa-7f7c-4f9d-9e3c-aea23c3a1f63
+
+	/// Avis dont la note contredit nettement le ton du texte.
+	measure 'Avis à examiner' = CALCULATE ( [Avis], fait_avis[concordance_note_texte] IN { "note haute, texte négatif", "note basse, texte positif" } )
+		formatString: #,0
+		displayFolder: 3. Sentiment
+		lineageTag: fe939a6a-1616-4f66-8d81-93f2da6d87bf
+
+	/// Avis citant le thème comme point fort (« mixte » compte des deux côtés).
+	measure 'Citations en force' = SUM ( fait_aspects[est_force] )
+		formatString: #,0
+		displayFolder: 4. Thèmes
+		lineageTag: 2af13503-fca1-44d4-95b5-6554d2f3aba8
+
+	/// Avis citant le thème comme irritant (« mixte » compte des deux côtés).
+	measure 'Citations en irritant' = SUM ( fait_aspects[est_irritant] )
+		formatString: #,0
+		displayFolder: 4. Thèmes
+		lineageTag: 5e14d32f-0806-4baa-a587-1dc771e906dc
+
+	/// Part des avis avec texte citant le thème comme point fort.
+	measure '% forces' = DIVIDE ( [Citations en force], [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 4. Thèmes
+		lineageTag: 3539eb38-9308-4cb1-a49e-809b9081bfb2
+
+	/// Part des avis avec texte citant le thème comme irritant.
+	measure '% irritants' = DIVIDE ( [Citations en irritant], [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 4. Thèmes
+		lineageTag: cf8619f4-aef0-45d3-a650-8f6e60708f11
+
+	measure 'Solde forces - irritants' = [% forces] - [% irritants]
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 4. Thèmes
+		lineageTag: ece5ba4d-a3bd-4b40-a95e-7d970cf66f58
+
+	measure '% avis avec au moins un irritant' = DIVIDE ( CALCULATE ( DISTINCTCOUNT ( fait_aspects[id_avis] ), fait_aspects[est_irritant] = 1 ), [Avis avec texte] )
+		formatString: 0.0 %
+		displayFolder: 4. Thèmes
+		lineageTag: e3228c7a-6f18-4795-b1ff-7eb84d51bc1d
+
+	/// Note moyenne des avis citant le thème comme irritant.
+	measure 'Note si irritant cité' =
+			VAR avis_irritant = CALCULATETABLE ( VALUES ( fait_aspects[id_avis] ), fait_aspects[est_irritant] = 1 )
+			RETURN CALCULATE ( [Note moyenne], TREATAS ( avis_irritant, fait_avis[id_avis] ) )
+		formatString: 0.00
+		displayFolder: 4. Thèmes
+		lineageTag: 13194940-8241-4f24-b594-ddc1eed3c374
+
+	/// Note des avis citant l'irritant − note des autres avis avec texte. Vide sous 5 citations.
+	measure 'Impact sur la note' =
+			VAR avis_irritant = CALCULATETABLE ( VALUES ( fait_aspects[id_avis] ), fait_aspects[est_irritant] = 1 )
+			VAR avis_texte = CALCULATETABLE ( VALUES ( fait_avis[id_avis] ), fait_avis[a_du_texte] = 1 )
+			VAR autres = EXCEPT ( avis_texte, TREATAS ( avis_irritant, fait_avis[id_avis] ) )
+			VAR note_irritant = CALCULATE ( [Note moyenne], TREATAS ( avis_irritant, fait_avis[id_avis] ) )
+			VAR note_autres = CALCULATE ( [Note moyenne], autres )
+			RETURN IF ( COUNTROWS ( avis_irritant ) >= 5, note_irritant - note_autres )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4. Thèmes
+		lineageTag: 812f8237-6160-4efb-b61c-0ec6f382bcbf
+
+	/// Points de note perdus pour 100 avis avec texte : fréquence × perte de note. Réagit aux filtres.
+	measure Priorité =
+			VAR impact = [Impact sur la note]
+			RETURN IF ( NOT ISBLANK ( impact ), [% irritants] * 100 * -impact )
+		formatString: 0.0
+		displayFolder: 4. Thèmes
+		lineageTag: 18520013-a5ec-4faf-9553-4dbb9b7c220d
+
+	/// Perte de note quand l'irritant est cité (valeur positive, pour l'axe vertical de la matrice des priorités).
+	measure 'Points de note perdus' = - [Impact sur la note]
+		formatString: 0.00
+		displayFolder: 4. Thèmes
+		lineageTag: 3d76dc2f-1c66-476b-976c-b4679dcc8909
+
+	column _
+		lineageTag: 12f92baf-287f-4a75-9ace-cd4396903e3e
+		isNameInferred
+		sourceColumn: [_]
+
+	partition _Mesures = calculated
+		mode: import
+		source = ROW("_", BLANK())
+

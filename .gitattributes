@@ -1,0 +1,2 @@
+# Données : aucune conversion des fins de ligne (les textes d'avis peuvent contenir des retours à la ligne)
+*.csv -text

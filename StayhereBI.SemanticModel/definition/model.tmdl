@@ -1,0 +1,23 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DaxQueryView_Desktop","DevMode"]
+
+ref table dim_residence
+ref table dim_theme
+ref table dim_date
+ref table fait_avis
+ref table fait_aspects
+ref table fait_verbatims
+ref table _Mesures
+
+ref cultureInfo fr-FR
+

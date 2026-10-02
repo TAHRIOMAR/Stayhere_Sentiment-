@@ -1,0 +1,87 @@
+/// Calendrier continu (table de dates).
+table dim_date
+	lineageTag: fa714c3c-2267-41a9-9010-9b9cf1189769
+	dataCategory: Time
+
+	column date
+		dataType: dateTime
+		isUnique
+		isKey
+		formatString: dd/MM/yyyy
+		lineageTag: fce02897-fe11-4474-8bb3-eca785cea9f6
+		sourceColumn: date
+
+	column annee
+		dataType: int64
+		formatString: 0
+		lineageTag: 41f6bc50-eb58-4d7f-8664-c028b85eb8dd
+		summarizeBy: none
+		sourceColumn: annee
+
+	column trimestre
+		dataType: string
+		lineageTag: da6c752d-68a2-46ab-aca1-f3669627cf54
+		sourceColumn: trimestre
+
+	column annee_trimestre
+		dataType: string
+		lineageTag: 9726f7d7-a982-416a-bfd9-e5b6107a430f
+		sourceColumn: annee_trimestre
+		sortByColumn: ordre_trimestre
+
+	column ordre_trimestre
+		dataType: int64
+		isHidden
+		lineageTag: 5b6f9a88-b043-4148-ba90-19e934416413
+		summarizeBy: none
+		sourceColumn: ordre_trimestre
+
+	column mois_num
+		dataType: int64
+		isHidden
+		lineageTag: 028bb92b-d3be-4044-ab4d-6ff618115eac
+		summarizeBy: none
+		sourceColumn: mois_num
+
+	column mois
+		dataType: string
+		lineageTag: 480a29a8-fb2f-4813-bd46-f90945fc4798
+		sourceColumn: mois
+		sortByColumn: mois_num
+
+	column annee_mois
+		dataType: string
+		lineageTag: c510e112-eded-45f7-abf5-b0e07d0368fb
+		sourceColumn: annee_mois
+		sortByColumn: ordre_mois
+
+	column ordre_mois
+		dataType: int64
+		isHidden
+		lineageTag: 3766559a-8d7b-4b10-b6eb-147f3a57f4dd
+		summarizeBy: none
+		sourceColumn: ordre_mois
+
+	column jour_semaine
+		dataType: string
+		lineageTag: f6e78210-cd34-48c5-8e77-5f7e37e96a71
+		sourceColumn: jour_semaine
+		sortByColumn: num_jour_semaine
+
+	column num_jour_semaine
+		dataType: int64
+		isHidden
+		lineageTag: 7982020c-bf7b-40be-8db6-ae326a9f0870
+		summarizeBy: none
+		sourceColumn: num_jour_semaine
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "dim_date.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"date", type date}, {"annee", Int64.Type}, {"trimestre", type text}, {"annee_trimestre", type text}, {"ordre_trimestre", Int64.Type}, {"mois_num", Int64.Type}, {"mois", type text}, {"annee_mois", type text}, {"ordre_mois", Int64.Type}, {"jour_semaine", type text}, {"num_jour_semaine", Int64.Type}}, "fr-FR")
+				in
+				    Types
+

@@ -1,0 +1,44 @@
+/// Thèmes détectés dans les avis. impact_note_reseau et priorite_reseau sont calculés sur tout le réseau et ne réagissent pas aux filtres.
+table dim_theme
+	lineageTag: 3b697dc7-40a3-43ec-82b1-2502399cffb9
+
+	column theme
+		dataType: string
+		isKey
+		lineageTag: ca6ddb2b-d42b-4546-9326-0550d8f9b970
+		sourceColumn: theme
+		sortByColumn: ordre_theme
+
+	column ordre_theme
+		dataType: int64
+		isHidden
+		lineageTag: 52569d2b-4a19-4312-9ce2-3dd045570e5d
+		summarizeBy: none
+		sourceColumn: ordre_theme
+
+	/// Note moyenne des avis citant le thème comme irritant, moins celle des autres avis avec texte (tout le réseau).
+	column impact_note_reseau
+		dataType: double
+		formatString: 0.00
+		lineageTag: f55ec9be-ce0a-4a47-b1ae-fd936976210f
+		summarizeBy: none
+		sourceColumn: impact_note_reseau
+
+	/// Points de note perdus pour 100 avis : fréquence de l'irritant × perte de note (tout le réseau).
+	column priorite_reseau
+		dataType: double
+		formatString: 0.0
+		lineageTag: b9c2979a-4a9c-4419-93e5-f8845c8e6fd4
+		summarizeBy: none
+		sourceColumn: priorite_reseau
+
+	partition dim_theme = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "dim_theme.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"theme", type text}, {"ordre_theme", Int64.Type}, {"impact_note_reseau", type number}, {"priorite_reseau", type number}}, "fr-FR")
+				in
+				    Types
+

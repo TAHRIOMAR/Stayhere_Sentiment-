@@ -1,0 +1,5 @@
+﻿comparaison,test,p_valeur,significatif_5pct
+Entre villes,Kruskal-Wallis,8.151411124683378e-06,True
+Entre toutes les résidences,Kruskal-Wallis,8.168188333044834e-11,True
+Entre résidences de Casablanca,Kruskal-Wallis,4.661796797946289e-06,True
+Entre résidences de Rabat,Kruskal-Wallis,0.0015960929172311627,True

@@ -1,0 +1,59 @@
+/// Résidences StayHere et leur ville.
+table dim_residence
+	lineageTag: 03f41ea1-da11-42c1-9d61-412721768e7b
+
+	column id_residence
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 3698d9ea-0b3a-445d-aacb-f8cfab019963
+		sourceColumn: id_residence
+
+	column residence
+		dataType: string
+		lineageTag: 25ce027d-ad78-45e6-8b24-17132a8e799a
+		sourceColumn: residence
+		sortByColumn: ordre_residence
+
+	column residence_court
+		dataType: string
+		lineageTag: dd8b11fa-97b5-490c-b339-a7b480eb60b3
+		sourceColumn: residence_court
+		sortByColumn: ordre_residence
+
+	column ville
+		dataType: string
+		lineageTag: fc2f1f0b-9e9a-4ed4-bdbb-7790f53cda5d
+		sourceColumn: ville
+		sortByColumn: ordre_ville
+
+	column ordre_residence
+		dataType: int64
+		isHidden
+		lineageTag: 7c2dcbbf-fa9c-4f2b-9165-17824d8ee6cf
+		summarizeBy: none
+		sourceColumn: ordre_residence
+
+	column ordre_ville
+		dataType: int64
+		isHidden
+		lineageTag: ef65ff40-654f-4d27-aeca-917b1a918a89
+		summarizeBy: none
+		sourceColumn: ordre_ville
+
+	column couleur_ville
+		dataType: string
+		isHidden
+		lineageTag: 5100da86-0e22-49b8-af74-80c09c2f03ba
+		sourceColumn: couleur_ville
+
+	partition dim_residence = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierPowerBI & "dim_residence.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id_residence", type text}, {"residence", type text}, {"residence_court", type text}, {"ville", type text}, {"ordre_residence", Int64.Type}, {"ordre_ville", Int64.Type}, {"couleur_ville", type text}}, "fr-FR")
+				in
+				    Types
+

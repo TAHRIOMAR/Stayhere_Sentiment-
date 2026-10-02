@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "StayhereBI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "42e5c471-dbd5-4937-bbc1-0459bd2c8274"
+  }
+}
